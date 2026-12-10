@@ -1,0 +1,27 @@
+# Scaffold only: no configuration loader is implemented.
+# Copy to project.local.toml for local customization (ignored by Git).
+# Paths are relative to the repository root.
+
+[project]
+name = "nyc-taxi-flow"
+year = 2026
+
+[spark]
+app_name = "nyc-taxi-flow-2026"
+master = "local[*]"
+session_timezone = "America/New_York"
+
+[paths]
+yellow_trips = "dataset/yellow_tripdata_2026/yellow_tripdata_2026-*.parquet"
+taxi_zones = "dataset/taxi_zone_lookup.csv"
+data_dictionary = "dataset/data_dictionary_trip_records_yellow.pdf"
+bronze = "data/bronze"
+silver = "data/silver"
+gold = "data/gold"
+features = "data/features"
+models = "artifacts/models"
+metrics = "artifacts/metrics"
+predictions = "artifacts/predictions"
+checkpoints = "checkpoints"
+spark_events = "spark-events"
+logs = "logs"

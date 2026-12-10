@@ -1,0 +1,6 @@
+# Consistent text files across Windows, macOS, and Linux
+* text=auto eol=lf
+
+# Preserve source binary files byte-for-byte; use ordinary Git storage
+*.parquet -text -diff
+*.pdf -text -diff

@@ -1,0 +1,81 @@
+# Python environments, bytecode, and tool caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.tox/
+.nox/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Packaging output
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+/configs/*.local.toml
+/configs/*.local.*.toml
+credentials/
+.secrets/
+*.pem
+*.key
+
+# Editor, OS, and temporary files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# Spark / Hadoop runtime state
+.sparkStaging/
+.spark-local/
+.ivy2/
+spark-warehouse/
+metastore_db/
+derby.log
+spark-events/
+checkpoints/
+logs/
+tmp/
+*.log
+*.crc
+hs_err_pid*
+replay_pid*
+
+# Generated data and ML artifacts: retain only directory placeholders
+/data/**
+!/data/**/
+!/data/**/.gitkeep
+/artifacts/**
+!/artifacts/**/
+!/artifacts/**/.gitkeep
+
+# Version only the intended raw inputs under dataset/
+/dataset/*
+!/dataset/README.md
+!/dataset/taxi_zone_lookup.csv
+!/dataset/data_dictionary_trip_records_yellow.pdf
+!/dataset/yellow_tripdata_2026/
+/dataset/yellow_tripdata_2026/*
+!/dataset/yellow_tripdata_2026/yellow_tripdata_2026-??.parquet

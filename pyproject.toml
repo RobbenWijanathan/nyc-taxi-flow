@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nyc-taxi-flow"
+version = "0.1.0"
+description = "PySpark ETL and machine learning scaffold for 2026 NYC Yellow Taxi trips"
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+dynamic = ["dependencies"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["nyc_taxi_flow*"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
