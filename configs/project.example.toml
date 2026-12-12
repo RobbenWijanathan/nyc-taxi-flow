@@ -1,27 +1,42 @@
-# Scaffold only: no configuration loader is implemented.
-# Copy to project.local.toml for local customization (ignored by Git).
-# Paths are relative to the repository root.
+# Copy to project.local.toml to override these defaults.
+# Relative paths resolve from the repository root.
 
 [project]
 name = "nyc-taxi-flow"
 year = 2026
+seed = 42
+reuse_checkpoints = true
 
 [spark]
 app_name = "nyc-taxi-flow-2026"
-master = "local[*]"
-session_timezone = "America/New_York"
+master = "local[2]"
+driver_memory = "2g"
+shuffle_partitions = 16
 
 [paths]
 yellow_trips = "dataset/yellow_tripdata_2026/yellow_tripdata_2026-*.parquet"
 taxi_zones = "dataset/taxi_zone_lookup.csv"
-data_dictionary = "dataset/data_dictionary_trip_records_yellow.pdf"
-bronze = "data/bronze"
-silver = "data/silver"
+bronze = "data/bronze/trips"
+silver = "data/silver/trips"
 gold = "data/gold"
-features = "data/features"
-models = "artifacts/models"
-metrics = "artifacts/metrics"
-predictions = "artifacts/predictions"
-checkpoints = "checkpoints"
-spark_events = "spark-events"
-logs = "logs"
+features = "data/features/hourly_demand"
+model = "artifacts/models/hourly_demand"
+predictions = "artifacts/predictions/hourly_demand"
+reports = "reports"
+
+# Fixed, documented scope limits; no thresholds are estimated on test data.
+[cleaning]
+min_minutes = 1.0
+max_minutes = 180.0
+min_miles = 0.05
+max_miles = 100.0
+max_speed_mph = 80.0
+max_fare = 500.0
+max_total = 1000.0
+
+[model]
+top_zones = 20
+train_fraction = 0.70
+validation_fraction = 0.15
+depths = [3, 5]
+iterations = 30

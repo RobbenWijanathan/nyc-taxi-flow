@@ -1,1 +1,1 @@
-"""Placeholders for future feature preparation and DataFrame-based Spark ML."""
+"""Historical demand features, Spark ML training, prediction, and evaluation."""

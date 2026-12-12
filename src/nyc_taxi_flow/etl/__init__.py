@@ -1,1 +1,1 @@
-"""Placeholders for future extraction, quality checks, transformation, and loading."""
+"""Extraction, quality rules, cleaning, enrichment, and Parquet storage."""

@@ -1,44 +1,37 @@
-# Planned pipeline
+# Pipeline decisions
 
-This document describes boundaries for future implementation. Every Python
-module is currently a documentation placeholder; no stage is executable.
+## Data flow
 
-| Stage | Future location | Intended responsibility |
-| --- | --- | --- |
-| Spark setup | `src/nyc_taxi_flow/spark.py` | Configure SparkSession and NYC session timezone |
-| Orchestration | `src/nyc_taxi_flow/pipeline.py` | Read configuration and coordinate batch stages |
-| Extract | `src/nyc_taxi_flow/etl/extract.py` | Read source Parquet and zone CSV with PySpark |
-| Quality | `src/nyc_taxi_flow/etl/quality.py` | Validate schemas, dates, nulls, ranges, and references |
-| Transform | `src/nyc_taxi_flow/etl/transform.py` | Clean trips, join zones, and derive flow aggregates |
-| Load | `src/nyc_taxi_flow/etl/load.py` | Persist bronze, silver, and gold Parquet outputs |
-| Features | `src/nyc_taxi_flow/ml/features.py` | Prepare features using Spark DataFrames and `pyspark.ml` |
-| Train | `src/nyc_taxi_flow/ml/train.py` | Fit a selected `pyspark.ml` pipeline |
-| Evaluate | `src/nyc_taxi_flow/ml/evaluate.py` | Evaluate on held-out data with Spark evaluators |
-| Predict | `src/nyc_taxi_flow/ml/predict.py` | Apply a saved Spark model and persist predictions |
+Monthly source Parquet -> common schema -> duplicate removal -> bronze checkpoint -> quality flags -> cleaned/enriched silver Parquet -> gold summaries.
 
-## Storage boundaries
+The forecast branches from bronze: valid pickup dates and mapped zones -> training-selected zones -> complete hourly grid -> historical lags and calendar features -> chronological splits -> validation selection -> held-out forecasts.
 
-- `dataset/`: versioned original inputs and reference documents.
-- `data/bronze/`: generated ingested data.
-- `data/silver/`: generated validated, cleaned, enriched trips.
-- `data/gold/`: generated aggregates for taxi flow analysis.
-- `data/features/`: generated model-ready datasets.
-- `artifacts/models/`, `artifacts/metrics/`, `artifacts/predictions/`: generated ML output.
+The notebook is the entry point. Small source functions implement repeated ETL/ML operations; there is no scheduler, database, web service, or separate processing framework.
 
-All generated contents are ignored by Git. The example TOML records these paths
-without creating a loader or committing to a partition scheme.
+## Quality policy
 
-## Decisions for development
+- Dates use `timestamp_ntz`: recorded NYC wall-clock time is preserved.
+- Actual pickup year and supplied file months define analytical scope. Isolated later timestamps do not imply a complete later month.
+- Deduplication compares all normalized analytical source columns, excluding provenance filename. There is no unique trip ID, so this is an explicit approximation to physical-trip deduplication.
+- Paid-trip analysis keeps duration 1-180 minutes, distance 0.05-100 miles, speed <=80 mph, fare $0.01-$500, and total $0.01-$1,000. These are fixed scope limits, not population quantile estimates. Legitimate unusual trips can be excluded.
+- Each rejected record receives its first failing quality reason. Counts reconcile with bronze and source totals. Bronze retains rejected observations for investigation.
+- Unknown passenger counts remain null with the reported value retained. Unknown location descriptions remain visible. No invented passenger counts or fees are used.
+- `total_amount` means recorded passenger charges, not profit or complete tip income.
 
-- Validate actual source years, timestamp coverage, and schemas before processing.
-- Define data quality rules, rejected-record handling, and duplicate criteria.
-- Decide the flow aggregation grain, partition keys, and repeat-run write behavior.
-- Choose a prediction target, features available at prediction time, and baseline.
-- Use chronological training/validation/test windows for time-dependent targets;
-  prevent future information from entering training features.
-- Choose Spark ML estimators and metrics after the task is defined.
-- Add focused tests as behavior is implemented, including tiny Spark fixtures.
+## Forecast contract
 
-Use PySpark DataFrame / Spark SQL APIs for ETL and `pyspark.ml` for modeling.
-There is no pandas, scikit-learn, external scheduler, or serving layer planned in
-this scaffold.
+At the start of hour t, predict the selected zone's pickup count during hour t. Features use only completed earlier pickup-count hours: t-1, t-24, t-168, the prior 24-hour average, and known calendar/zone information. Later fare and journey outcomes never select this target population.
+
+Zones are selected using training volume only. Splits use common calendar-day boundaries across zones, with 70% training, 15% validation, and 15% test. The first week supplies lag history. The stronger of two baselines and one of two GBT depths are chosen using validation MAE. Test outcomes do not revise those decisions. The Spark indexer and regressor fit on training rows only.
+
+Validation/test features may include earlier observations in those periods: this is rolling one-hour forecasting, not an open-loop forecast for the entire test period. A live pickup feed with prompt reporting is assumed; monthly TLC publication does not provide one. Reporting delays and corrections require separate evaluation before operational use.
+
+Zero filling applies only within a verified period with no missing source months or days. A zone can have zero pickups in a covered hour; an absent source file cannot establish zero activity. The local wall-clock grid uses 24 bins/day and cannot distinguish repeated daylight-saving hours.
+
+MAE, RMSE, WAPE, bias, hourly errors, and zone errors are reported. Tree split importance is descriptive and can be shared by correlated features. It does not prove causality or effects of interventions.
+
+## Reproducibility and cost
+
+Input SHA-256 hashes, configuration, library versions, split dates, zone IDs, and selection metrics are recorded in `reports/metrics.json`. Spark casts files separately to handle optional monthly columns. Parquet checkpoints prevent repeated raw-data union/deduplication. Only small aggregated summaries reach Python for plotting; the complete trip table never does. Model fitting uses the much smaller hourly zone table, with two shallow tree candidates rather than a large search.
+
+Generated data/models/forecasts stay local and ignored. The notebook and compact reports are versioned so portfolio readers can inspect real output without running the full dataset.

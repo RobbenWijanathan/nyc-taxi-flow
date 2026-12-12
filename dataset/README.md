@@ -9,15 +9,23 @@ them as source inputs; write processed results to `data/`.
 | `taxi_zone_lookup.csv` | Taxi zone reference lookup | 1 file |
 | `data_dictionary_trip_records_yellow.pdf` | Yellow Taxi field reference | 1 file |
 
-Inventory recorded on **2026-12-10**. Month and year coverage above is based on
-filenames. November and December files are absent; this is not a complete
-twelve-month dataset yet. File contents, timestamp coverage, and schemas have not
-been validated as part of scaffolding.
+Inventory checked on **2026-12-12**. November and December files are absent;
+this is not a complete twelve-month dataset. The notebook audits actual pickup
+years and covered months with Spark, rather than trusting the filenames.
+
+The supplied files contain a small number of older-year timestamps and records
+spilling into adjacent months. The pipeline excludes older pickup years and
+unloaded months from analysis. It retains within-coverage month corrections.
+`request_source` appears from June onwards; earlier files receive a null column
+when schemas are combined. NYC wall-clock timestamps are preserved as
+`timestamp_ntz`.
 
 Official source reference: [NYC TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).
-The local files were already supplied in the repository; this scaffold did not
-download, replace, or verify them against the publisher. TLC publishes monthly
-Parquet files, typically with a two-month delay.
+The local files were already supplied in the repository. The pipeline does not
+download, replace, or change them, and no byte-for-byte comparison against the
+publisher is claimed. SHA-256 hashes for the monthly files and lookup are recorded
+in `reports/metrics.json`. TLC publishes monthly Parquet files, typically with a
+two-month delay.
 
 When later adding monthly files, retain the naming convention and verify the
 actual pickup timestamps, schema, source, and file size. The directory name alone

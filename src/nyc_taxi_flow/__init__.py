@@ -1,1 +1,1 @@
-"""PySpark ETL and ML project for NYC Yellow Taxi trips; scaffold only."""
+"""PySpark ETL and hourly pickup forecasting for NYC Yellow Taxi records."""

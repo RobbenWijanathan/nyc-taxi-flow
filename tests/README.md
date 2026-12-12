@@ -1,13 +1,13 @@
-# Future tests
+# Verification
 
-No tests or fixtures are implemented in this scaffold.
+Use the same Python/Spark/Java environment as the notebook:
 
-As pipeline behavior is developed, use Python's standard-library `unittest`,
-small in-memory Spark DataFrames, and `pyspark.testing` assertions. Keep tests
-independent of the full source dataset and use temporary output directories.
+```bash
+python -m unittest discover -s tests -v
+```
 
-Cover schema and year validation, quality rules, transformations, zone joins,
-output behavior on repeat runs, feature leakage, and model save/load behavior
-when those features exist. Do not commit generated fixtures or trained models.
+The tests use small in-memory Spark fixtures and temporary output directories, independent of the full dataset. They cover invalid dates/numbers, quality-rule precedence, unknown passengers and zones, a partitioned Parquet round trip, zero-filled hours, historical feature timing, and correct evaluation of integer-count baselines.
 
-No extra testing dependency is needed for this starting point.
+The leakage test changes the target and future observations and checks that features at or before that hour remain unchanged. It also checks exact lag positions and the rolling-average boundary.
+
+The full notebook performs integration checks on actual data: source-year audit, duplicate/quality row reconciliation, date coverage, common temporal split boundaries, and prediction equivalence after saving/loading the fitted Spark pipeline.

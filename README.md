@@ -1,120 +1,74 @@
-# NYC Taxi Flow
+# NYC Taxi Flow: PySpark ETL and demand forecasting
 
-Project scaffold for a batch ETL pipeline and machine learning on the **2026 NYC
-Yellow Taxi** dataset. Data processing will use PySpark DataFrames / Spark SQL;
-machine learning will use the DataFrame API in `pyspark.ml`.
+A complete notebook project using the available **2026 NYC Yellow Taxi Trip Records**. PySpark performs all data processing, aggregation, and machine learning. Matplotlib renders small Spark summaries; pandas and scikit-learn are not used.
 
-**Status: scaffold only.** Python modules contain documentation placeholders.
-There is no runnable pipeline, configuration loader, data transformation, or model
-implementation yet. The prediction target and model will be chosen during development.
+Start with [the executed notebook](notebooks/nyc_yellow_taxi_2026.ipynb), [computed findings](reports/findings.md), or [run metrics and input hashes](reports/metrics.json).
 
-## Repository layout
+## What the project does
 
-```text
-nyc-taxi-flow/
-|-- configs/
-|   `-- project.example.toml     # Configuration template; not loaded yet
-|-- dataset/                    # Original inputs, included in Git
-|   |-- README.md               # Inventory and source reference
-|   |-- data_dictionary_trip_records_yellow.pdf
-|   |-- taxi_zone_lookup.csv
-|   `-- yellow_tripdata_2026/    # Existing January-October Parquet files
-|-- src/nyc_taxi_flow/
-|   |-- spark.py                # Future Spark session setup
-|   |-- pipeline.py             # Future batch orchestration
-|   |-- etl/                    # Extract, transform, quality checks, load
-|   `-- ml/                     # Features, training, evaluation, prediction
-|-- tests/                      # Future test guidance; no tests implemented
-|-- docs/pipeline.md            # Planned stages and decisions still to make
-|-- data/                       # Generated bronze/silver/gold/features; ignored
-|-- artifacts/                  # Generated models/metrics/predictions; ignored
-|-- pyproject.toml              # Package metadata; src layout
-`-- requirements.txt            # Single source for runtime dependencies
-```
+1. Reads every local monthly Parquet file and normalizes schema differences.
+2. Audits actual pickup years, removes identical analytical records, and saves a bronze checkpoint.
+3. Applies explicit quality rules, preserves unknown passenger counts as null, joins taxi zones, and saves cleaned Parquet partitioned by month.
+4. Explores daily/monthly demand, weekday-hour patterns, comparable-distance travel times, recorded charges, and geographical concentration.
+5. Forecasts next-hour pickup counts in 20 zones selected from training data. Chronological train/validation/test periods compare gradient-boosted trees with previous-hour and previous-week baselines.
+6. Saves forecasts, a reusable Spark ML pipeline, five figures, and conclusions generated from computed results.
 
-Only `.gitkeep` placeholders are committed inside `data/` and `artifacts/`.
+Demand counts are built before fare/duration cleaning, so future journey outcomes do not select the forecast target. Evaluation rolls forward one hour at a time using earlier observed counts; it is not a multi-day forecast made at the test-period boundary.
 
-## Prerequisites
+## Run
 
-- Python **3.11-3.14**; select the intended interpreter before creating the virtual environment.
-- JDK **17 or later**, with `JAVA_HOME` set to the JDK installation directory and
-  its `bin` directory on `PATH`. JDK 17 or 21 is a suitable baseline.
-- Git for committing and pushing the repository.
+Use **Python 3.11-3.14** and a **full JDK 17 or 21** with `JAVA_HOME` configured. The full run is verified with Python 3.12, JDK 21, and Spark 4.3.0 on Ubuntu in WSL2. On Windows, WSL2 avoids native Hadoop filesystem setup. Allow several GB of output/scratch storage; runtime depends on CPU and filesystem speed.
 
-The runtime dependency is pinned to [PySpark 4.3.0](https://pypi.org/project/pyspark/4.3.0/).
-The `ml` extra installs NumPy as a dependency required by Spark MLlib; application
-ETL and ML code should use PySpark APIs. No pandas, scikit-learn, or separate ETL
-framework is declared. See the [official PySpark installation requirements](https://spark.apache.org/docs/4.3.0/api/python/getting_started/install.html).
-
-## Local setup
-
-Run these commands from the repository root. They are setup instructions; this
-scaffolding change does not install dependencies or start Spark.
-
-Windows PowerShell (activation is optional with explicit interpreter paths):
-
-```powershell
-python --version
-java -version
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --upgrade pip
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m pip install --no-deps -e .
-Copy-Item configs/project.example.toml configs/project.local.toml
-```
-
-macOS / Linux:
+From the repository root in Linux/WSL2:
 
 ```bash
-python3 --version
-java -version
 python3 -m venv .venv
-.venv/bin/python -m pip install --upgrade pip
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python -m pip install --no-deps -e .
-cp configs/project.example.toml configs/project.local.toml
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pip install --no-deps -e .
+python -m nyc_taxi_flow.pipeline
 ```
 
-`project.local.toml` is ignored by Git. Its values are a template for later
-development, and no module reads it yet. All example paths are relative to the
-repository root. No `.env` loader is required at this stage.
+The command executes the notebook top to bottom and saves its tables, figures, metrics, and conclusions in place. Alternatively, open it in VS Code/Jupyter with the environment's Python kernel. To change defaults, copy `configs/project.example.toml` to `configs/project.local.toml`; the notebook merges local values by section. Generated output paths must stay under this repository's `data/`, `artifacts/`, or `reports/` folders.
 
-Java must be available before Spark can run. On Windows, if native Hadoop
-filesystem support is required later, use WSL2 or a verified Hadoop distribution
-compatible with Spark rather than adding downloaded executables to this repository.
+Completed ETL checkpoints are reused when input hashes, ETL code, cleaning rules, output paths, and Spark version match the checkpoint manifest. Counts are checked again. Set `reuse_checkpoints = false` in the local `[project]` section to rebuild them; training and evaluation run each time.
 
-## Dataset and Git policy
-
-The original Parquet files, zone lookup CSV, data dictionary PDF, and dataset README
-are intentionally included in Git. The current files are preserved in place. See
-[the dataset inventory](dataset/README.md) for coverage and provenance notes.
-
-`.gitignore` excludes virtual environments, local configuration, secrets, editor
-settings, caches, logs, Spark runtime files, build output, processed datasets,
-models, metrics, and predictions. Inside `dataset/`, it permits the documented
-inputs and monthly `yellow_tripdata_2026-??.parquet` files. Put generated data under
-`data/` and generated ML output under `artifacts/`.
-
-The existing monthly Parquet files are about 56-72 MiB each and remain ordinary
-Git files. GitHub warns above 50 MiB and blocks files above 100 MiB; configure
-[Git LFS](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github)
-**before committing** any future file above that limit. This scaffold does not
-migrate existing data or rewrite Git history.
-
-Local `.vscode` settings are excluded from the next repository snapshot; ignoring
-files does not remove copies in earlier commits.
-
-Before making the scaffold commit:
+The prepared environment for this workspace remains in `.venv-linux/`. From an Ubuntu-24.04 terminal in this repository, rerun it with:
 
 ```bash
-git add .
-git diff --cached --stat
-git diff --cached --name-status
-git status --short
-git commit -m "Scaffold PySpark ETL and ML project"
-git push
+export JAVA_HOME="$(cat .cache/java_home.txt)"
+PYTHONPATH=src .venv-linux/bin/python -m nyc_taxi_flow.pipeline
 ```
 
-Review the staged list before committing. The dataset is already tracked, so
-unchanged input files will remain in the remote repository without appearing as
-new files in this commit. No commit or push is performed by the scaffold setup.
+Those environment/runtime paths are local and ignored by Git; use the setup above for a fresh clone.
+
+## Results and interpretation
+
+![Taxi demand over time](reports/figures/01_demand_over_time.png)
+
+[The findings report](reports/findings.md) contains the actual counts, most interesting patterns, held-out model performance, and limitations. `total_amount` is the recorded passenger charge, includes taxes/fees and recorded tips, and omits cash tips. It is not driver income. Pickup records measure served activity, not unmet passenger demand.
+
+The supplied filenames cover **January-October**, not the entire year. Timestamps are independently audited; older-year records and spillover into unloaded months are excluded. See [dataset notes](dataset/README.md) and [pipeline decisions](docs/pipeline.md).
+
+## Files and Git policy
+
+| Location | Contents | In Git |
+| --- | --- | --- |
+| `dataset/` | Original monthly Parquet, zone lookup, field dictionary | Yes |
+| `notebooks/` | Executed analysis with outputs | Yes |
+| `src/nyc_taxi_flow/` | Small, readable ETL and ML functions; notebook runner | Yes |
+| `configs/`, `tests/`, `docs/` | Defaults, focused tests, methodology | Yes |
+| `reports/` | Compact computed findings, metrics, and figures | Yes |
+| `data/` | Bronze/silver/gold Parquet and hourly features | Placeholders only |
+| `artifacts/` | Trained Spark model and held-out predictions | Placeholders only |
+| Virtual environments, local settings, caches, logs | Machine-specific or generated files | No |
+
+The source dataset is retained in ordinary Git. Existing monthly files are below GitHub's 100 MiB file limit; configure Git LFS before adding a future file above that limit. No raw data is modified, no external service is required, and running the pipeline does not commit or push anything.
+
+## Verification
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+Tests use tiny Spark fixtures to check rejection reasons, unknown values, Parquet round trips, zero-count hours, and leakage-safe lags. The notebook additionally checks row reconciliation, source-day coverage, time boundaries, and saved-model prediction equivalence. See [test notes](tests/README.md).
