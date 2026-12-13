@@ -29,8 +29,6 @@ pip-wheel-metadata/
 .env
 .env.*
 !.env.example
-/configs/*.local.toml
-/configs/*.local.*.toml
 credentials/
 .secrets/
 *.pem

@@ -69,277 +69,302 @@
       "sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed"
     }
   ],
-  "config": {
-    "project": {
-      "name": "nyc-taxi-flow",
+  "source_audit": [
+    {
+      "source_file": "yellow_tripdata_2026-01.parquet",
       "year": 2026,
-      "seed": 42,
-      "reuse_checkpoints": true
+      "count": 3724883
     },
-    "spark": {
-      "app_name": "nyc-taxi-flow-2026",
-      "master": "local[2]",
-      "driver_memory": "2g",
-      "shuffle_partitions": 16
+    {
+      "source_file": "yellow_tripdata_2026-01.parquet",
+      "year": 2025,
+      "count": 6
     },
-    "paths": {
-      "yellow_trips": "dataset/yellow_tripdata_2026/yellow_tripdata_2026-*.parquet",
-      "taxi_zones": "dataset/taxi_zone_lookup.csv",
-      "bronze": "data/bronze/trips",
-      "silver": "data/silver/trips",
-      "gold": "data/gold",
-      "features": "data/features/hourly_demand",
-      "model": "artifacts/models/hourly_demand",
-      "predictions": "artifacts/predictions/hourly_demand",
-      "reports": "reports"
+    {
+      "source_file": "yellow_tripdata_2026-02.parquet",
+      "year": 2026,
+      "count": 3399866
     },
-    "cleaning": {
-      "min_minutes": 1.0,
-      "max_minutes": 180.0,
-      "min_miles": 0.05,
-      "max_miles": 100.0,
-      "max_speed_mph": 80.0,
-      "max_fare": 500.0,
-      "max_total": 1000.0
+    {
+      "source_file": "yellow_tripdata_2026-03.parquet",
+      "year": 2026,
+      "count": 3952449
     },
-    "model": {
-      "top_zones": 20,
-      "train_fraction": 0.7,
-      "validation_fraction": 0.15,
-      "depths": [
-        3,
-        5
-      ],
-      "iterations": 30
+    {
+      "source_file": "yellow_tripdata_2026-03.parquet",
+      "year": 2009,
+      "count": 1
+    },
+    {
+      "source_file": "yellow_tripdata_2026-03.parquet",
+      "year": 2008,
+      "count": 1
+    },
+    {
+      "source_file": "yellow_tripdata_2026-04.parquet",
+      "year": 2026,
+      "count": 3831236
+    },
+    {
+      "source_file": "yellow_tripdata_2026-04.parquet",
+      "year": 2009,
+      "count": 3
+    },
+    {
+      "source_file": "yellow_tripdata_2026-04.parquet",
+      "year": 2001,
+      "count": 1
+    },
+    {
+      "source_file": "yellow_tripdata_2026-05.parquet",
+      "year": 2026,
+      "count": 4090834
+    },
+    {
+      "source_file": "yellow_tripdata_2026-05.parquet",
+      "year": 2009,
+      "count": 1
+    },
+    {
+      "source_file": "yellow_tripdata_2026-05.parquet",
+      "year": 2008,
+      "count": 1
+    },
+    {
+      "source_file": "yellow_tripdata_2026-06.parquet",
+      "year": 2026,
+      "count": 3837247
+    },
+    {
+      "source_file": "yellow_tripdata_2026-06.parquet",
+      "year": 2008,
+      "count": 1
+    },
+    {
+      "source_file": "yellow_tripdata_2026-07.parquet",
+      "year": 2026,
+      "count": 3530108
+    },
+    {
+      "source_file": "yellow_tripdata_2026-07.parquet",
+      "year": 2008,
+      "count": 1
+    },
+    {
+      "source_file": "yellow_tripdata_2026-08.parquet",
+      "year": 2026,
+      "count": 3336715
+    },
+    {
+      "source_file": "yellow_tripdata_2026-08.parquet",
+      "year": 2009,
+      "count": 1
+    },
+    {
+      "source_file": "yellow_tripdata_2026-09.parquet",
+      "year": 2026,
+      "count": 3876043
+    },
+    {
+      "source_file": "yellow_tripdata_2026-09.parquet",
+      "year": 2009,
+      "count": 1
+    },
+    {
+      "source_file": "yellow_tripdata_2026-10.parquet",
+      "year": 2026,
+      "count": 4366093
+    },
+    {
+      "source_file": "yellow_tripdata_2026-10.parquet",
+      "year": 2009,
+      "count": 1
     }
-  },
-  "etl_code_sha256": {
-    "__init__.py": "0aefe85aa626ff7be74b756832ebeb28deec79d8a2df2ed002f8fc097cbef07d",
-    "extract.py": "54040302991a92bdbe19815b2037086576f7d217349348b4ddcbba2884d95825",
-    "load.py": "a07bafc7ee8a606a96d8535d10dcf48bc87c056c7e8b917bbb8a09fed97be278",
-    "quality.py": "6e90d97f6ceee3bb28bbe0ebf7c4370d427f4bda215e11b95b61c0b9169ebf29",
-    "transform.py": "c45e628a70d2e16665fda98f7100f93b674f4488773210386809f004bc98ae83"
-  },
+  ],
+  "reused_etl_checkpoints": false,
+  "etl_sha256": "206400679e07d21914b32310d68d48be6d32111286d0eaa1e1364c835814cdea",
   "raw_records": 37945493,
   "duplicate_records": 7,
   "bronze_records": 37945486,
   "quality_counts": {
-    "accepted": 35729689,
     "invalid_distance": 1164293,
+    "outside_target_year": 19,
     "invalid_duration": 869922,
     "invalid_charge": 175556,
     "implausible_speed": 5977,
-    "outside_loaded_months": 30,
-    "outside_target_year": 19
+    "accepted": 35729689,
+    "outside_loaded_months": 30
   },
   "cleaned_records": 35729689,
   "trip_summary": {
     "trips": 35729689,
-    "recorded_charges": 1092128389.440748,
+    "recorded_charges": 1092128389.4405024,
     "median_miles": 1.98,
     "median_minutes": 14.45,
-    "unknown_passengers": 9250040,
-    "unknown_pickup_zones": 40830
+    "unknown_passengers": 9250040
   },
   "monthly_demand": [
     {
       "month": "2026-01",
       "pickups": 3724894,
-      "days": 31,
       "pickups_per_day": 120157.87096774194
     },
     {
       "month": "2026-02",
       "pickups": 3399866,
-      "days": 28,
       "pickups_per_day": 121423.78571428571
     },
     {
       "month": "2026-03",
       "pickups": 3952443,
-      "days": 31,
       "pickups_per_day": 127498.16129032258
     },
     {
       "month": "2026-04",
       "pickups": 3831256,
-      "days": 30,
       "pickups_per_day": 127708.53333333334
     },
     {
       "month": "2026-05",
       "pickups": 4090824,
-      "days": 31,
       "pickups_per_day": 131962.06451612903
     },
     {
       "month": "2026-06",
       "pickups": 3837239,
-      "days": 30,
       "pickups_per_day": 127907.96666666666
     },
     {
       "month": "2026-07",
       "pickups": 3530077,
-      "days": 31,
       "pickups_per_day": 113873.45161290323
     },
     {
       "month": "2026-08",
       "pickups": 3336734,
-      "days": 31,
       "pickups_per_day": 107636.58064516129
     },
     {
       "month": "2026-09",
       "pickups": 3876026,
-      "days": 30,
       "pickups_per_day": 129200.86666666667
     },
     {
       "month": "2026-10",
       "pickups": 4366078,
-      "days": 31,
       "pickups_per_day": 140841.2258064516
     }
+  ],
+  "peak_hour": {
+    "weekday": 3,
+    "hour": 18,
+    "count": 449047,
+    "days": 44,
+    "mean_pickups": 10205.613636363636
+  },
+  "weekday_duration_range": [
+    10.583333333333334,
+    20.333333333333332
   ],
   "distance_summary": [
     {
       "distance_band": "1: <1 mile",
       "trips": 7141970,
-      "charges": 112244793.05998404,
-      "median_charge": 14.7,
-      "median_minutes": 5.966666666666667
+      "charges": 112244793.05988361,
+      "median_charge": 14.7
     },
     {
       "distance_band": "2: 1-3 miles",
       "trips": 16466514,
-      "charges": 379223294.9098926,
-      "median_charge": 21.75,
-      "median_minutes": 12.683333333333334
+      "charges": 379223294.9099076,
+      "median_charge": 21.75
     },
     {
       "distance_band": "3: 3-5 miles",
       "trips": 4905579,
-      "charges": 164462777.3600247,
-      "median_charge": 31.98,
-      "median_minutes": 20.783333333333335
+      "charges": 164462777.3599656,
+      "median_charge": 31.98
     },
     {
       "distance_band": "4: 5-10 miles",
       "trips": 4443527,
-      "charges": 207872381.5199936,
-      "median_charge": 43.47,
-      "median_minutes": 25.983333333333334
+      "charges": 207872381.52001035,
+      "median_charge": 43.47
     },
     {
       "distance_band": "5: 10+ miles",
       "trips": 2772099,
-      "charges": 228325142.59013608,
-      "median_charge": 82.21,
-      "median_minutes": 42.583333333333336
+      "charges": 228325142.5901556,
+      "median_charge": 82.21
+    }
+  ],
+  "airport_summary": [
+    {
+      "pickup_group": "JFK",
+      "median_charge": 87.8,
+      "median_miles": 16.97
+    },
+    {
+      "pickup_group": "LaGuardia",
+      "median_charge": 70.3,
+      "median_miles": 9.38
+    },
+    {
+      "pickup_group": "Other",
+      "median_charge": 22.96,
+      "median_miles": 1.84
     }
   ],
   "top_pickup_zones": [
     {
       "pickup_location_id": 237,
       "pickup_zone": "Upper East Side South",
-      "pickup_borough": "Manhattan",
-      "trips": 1605243,
-      "charges": 35633243.34999919,
-      "median_charge": 18.75,
-      "median_miles": 1.25,
-      "median_minutes": 10.133333333333333
+      "trips": 1605243
     },
     {
       "pickup_location_id": 161,
       "pickup_zone": "Midtown Center",
-      "pickup_borough": "Manhattan",
-      "trips": 1466861,
-      "charges": 40567728.929999866,
-      "median_charge": 23.15,
-      "median_miles": 1.58,
-      "median_minutes": 13.866666666666667
+      "trips": 1466861
     },
     {
       "pickup_location_id": 236,
       "pickup_zone": "Upper East Side North",
-      "pickup_borough": "Manhattan",
-      "trips": 1425082,
-      "charges": 32587019.659999024,
-      "median_charge": 19.25,
-      "median_miles": 1.47,
-      "median_minutes": 10.566666666666666
+      "trips": 1425082
     },
     {
       "pickup_location_id": 132,
       "pickup_zone": "JFK Airport",
-      "pickup_borough": "Queens",
-      "trips": 1399974,
-      "charges": 112317042.33000496,
-      "median_charge": 87.79,
-      "median_miles": 16.97,
-      "median_minutes": 41.21666666666667
+      "trips": 1399974
     },
     {
       "pickup_location_id": 186,
       "pickup_zone": "Penn Station/Madison Sq West",
-      "pickup_borough": "Manhattan",
-      "trips": 1095260,
-      "charges": 29813756.18999867,
-      "median_charge": 23.58,
-      "median_miles": 1.58,
-      "median_minutes": 15.183333333333334
+      "trips": 1095260
     },
     {
       "pickup_location_id": 162,
       "pickup_zone": "Midtown East",
-      "pickup_borough": "Manhattan",
-      "trips": 1087788,
-      "charges": 28760056.069998648,
-      "median_charge": 22.45,
-      "median_miles": 1.57,
-      "median_minutes": 13.4
+      "trips": 1087788
     },
     {
       "pickup_location_id": 142,
       "pickup_zone": "Lincoln Square East",
-      "pickup_borough": "Manhattan",
-      "trips": 1042711,
-      "charges": 25122735.229998708,
-      "median_charge": 20.64,
-      "median_miles": 1.66,
-      "median_minutes": 11.483333333333333
+      "trips": 1042711
     },
     {
       "pickup_location_id": 230,
       "pickup_zone": "Times Sq/Theatre District",
-      "pickup_borough": "Manhattan",
-      "trips": 1022150,
-      "charges": 31424792.979998164,
-      "median_charge": 23.94,
-      "median_miles": 1.69,
-      "median_minutes": 14.333333333333334
+      "trips": 1022150
     },
     {
       "pickup_location_id": 79,
       "pickup_zone": "East Village",
-      "pickup_borough": "Manhattan",
-      "trips": 965865,
-      "charges": 25460405.6199953,
-      "median_charge": 23.24,
-      "median_miles": 1.98,
-      "median_minutes": 13.366666666666667
+      "trips": 965865
     },
     {
       "pickup_location_id": 170,
       "pickup_zone": "Murray Hill",
-      "pickup_borough": "Manhattan",
-      "trips": 928969,
-      "charges": 24400893.969997995,
-      "median_charge": 22.65,
-      "median_miles": 1.62,
-      "median_minutes": 13.516666666666667
+      "trips": 928969
     }
   ],
   "top_cross_zone_flows": [
@@ -348,61 +373,61 @@
       "dropoff_location_id": 236,
       "pickup_zone": "Upper East Side South",
       "dropoff_zone": "Upper East Side North",
-      "trips": 234069
+      "count": 234069
     },
     {
       "pickup_location_id": 236,
       "dropoff_location_id": 237,
       "pickup_zone": "Upper East Side North",
       "dropoff_zone": "Upper East Side South",
-      "trips": 198018
+      "count": 198018
     },
     {
       "pickup_location_id": 161,
       "dropoff_location_id": 237,
       "pickup_zone": "Midtown Center",
       "dropoff_zone": "Upper East Side South",
-      "trips": 104900
+      "count": 104900
     },
     {
       "pickup_location_id": 237,
       "dropoff_location_id": 161,
       "pickup_zone": "Upper East Side South",
       "dropoff_zone": "Midtown Center",
-      "trips": 98195
+      "count": 98195
     },
     {
       "pickup_location_id": 161,
       "dropoff_location_id": 236,
       "pickup_zone": "Midtown Center",
       "dropoff_zone": "Upper East Side North",
-      "trips": 85419
+      "count": 85419
     },
     {
       "pickup_location_id": 237,
       "dropoff_location_id": 162,
       "pickup_zone": "Upper East Side South",
       "dropoff_zone": "Midtown East",
-      "trips": 81442
+      "count": 81442
     },
     {
       "pickup_location_id": 142,
       "dropoff_location_id": 239,
       "pickup_zone": "Lincoln Square East",
       "dropoff_zone": "Upper West Side South",
-      "trips": 80818
+      "count": 80818
     },
     {
       "pickup_location_id": 239,
       "dropoff_location_id": 238,
       "pickup_zone": "Upper West Side South",
       "dropoff_zone": "Upper West Side North",
-      "trips": 78858
+      "count": 78858
     }
   ],
-  "train_end_exclusive": "2026-08-01T00:00:00",
-  "validation_end_exclusive": "2026-09-16T00:00:00",
-  "test_end_exclusive": "2026-11-01T00:00:00",
+  "train_end_exclusive": "2026-08-01 00:00:00",
+  "validation_end_exclusive": "2026-09-16 00:00:00",
+  "test_end_exclusive": "2026-11-01 00:00:00",
   "split_counts": {
     "train": 98400,
     "validation": 22080,
@@ -434,14 +459,14 @@
     "previous_hour": {
       "mae": 30.309646739130436,
       "rmse": 44.3973224115919,
-      "wape_percent": 22.742524810817937,
-      "bias": 0.03183876811594203
+      "bias": 0.03183876811594203,
+      "wape_percent": 22.742524810817937
     },
     "previous_week": {
       "mae": 26.899184782608696,
       "rmse": 45.32228992193704,
-      "wape_percent": 20.18352053306727,
-      "bias": -2.9840579710144928
+      "bias": -2.9840579710144928,
+      "wape_percent": 20.18352053306727
     }
   },
   "model_validation": [
@@ -449,15 +474,15 @@
       "depth": 3,
       "mae": 22.51551691134786,
       "rmse": 34.02119136812873,
-      "wape_percent": 16.894281427689453,
-      "bias": 0.10182632330316461
+      "bias": 0.10182632330316461,
+      "wape_percent": 16.894281427689453
     },
     {
       "depth": 5,
       "mae": 20.324878228989583,
-      "rmse": 31.241914438802887,
-      "wape_percent": 15.250558720728606,
-      "bias": -0.36153755046550173
+      "rmse": 31.24191443880289,
+      "bias": -0.36153755046550173,
+      "wape_percent": 15.250558720728606
     }
   ],
   "chosen_baseline": "previous_week",
@@ -466,16 +491,16 @@
   "baseline_test": {
     "mae": 24.89610507246377,
     "rmse": 39.81570201329614,
-    "wape_percent": 15.197604018957954,
-    "bias": -0.974909420289855
+    "bias": -0.974909420289855,
+    "wape_percent": 15.197604018957954
   },
   "gbt_test": {
     "mae": 21.17675396810542,
-    "rmse": 31.50859697131225,
-    "wape_percent": 12.927159500548864,
-    "bias": -0.5092798994162487
+    "rmse": 31.508596971312254,
+    "bias": -0.5092798994162487,
+    "wape_percent": 12.927159500548864
   },
-  "mae_reduction_percent": 14.93948990628306,
+  "mae_reduction_percent": 14.939489906283054,
   "test_mapped_pickup_coverage_percent": 56.665492747025226,
   "feature_importance": {
     "lag_1": 0.5007152078051267,
@@ -489,16 +514,135 @@
     "weekday_cos": 0.008101854394833727,
     "is_weekend": 0.0008191945453578401
   },
+  "zone_errors": [
+    {
+      "pickup_location_id": 132,
+      "mean_pickups": 203.5326086956522,
+      "mae": 33.84486970399658,
+      "Zone": "JFK Airport"
+    },
+    {
+      "pickup_location_id": 138,
+      "mean_pickups": 150.8804347826087,
+      "mae": 30.051624871773274,
+      "Zone": "LaGuardia Airport"
+    },
+    {
+      "pickup_location_id": 161,
+      "mean_pickups": 222.13315217391303,
+      "mae": 27.071407547099977,
+      "Zone": "Midtown Center"
+    },
+    {
+      "pickup_location_id": 237,
+      "mean_pickups": 269.54528985507244,
+      "mae": 26.455051459249713,
+      "Zone": "Upper East Side South"
+    },
+    {
+      "pickup_location_id": 142,
+      "mean_pickups": 180.10507246376812,
+      "mae": 25.65254605559437,
+      "Zone": "Lincoln Square East"
+    },
+    {
+      "pickup_location_id": 236,
+      "mean_pickups": 243.25452898550725,
+      "mae": 25.224844778857562,
+      "Zone": "Upper East Side North"
+    },
+    {
+      "pickup_location_id": 186,
+      "mean_pickups": 164.57427536231884,
+      "mae": 24.342834233443618,
+      "Zone": "Penn Station/Madison Sq West"
+    },
+    {
+      "pickup_location_id": 79,
+      "mean_pickups": 160.92481884057972,
+      "mae": 23.028990198824467,
+      "Zone": "East Village"
+    },
+    {
+      "pickup_location_id": 162,
+      "mean_pickups": 166.0570652173913,
+      "mae": 20.697738631566047,
+      "Zone": "Midtown East"
+    },
+    {
+      "pickup_location_id": 230,
+      "mean_pickups": 154.6105072463768,
+      "mae": 19.37778354511773,
+      "Zone": "Times Sq/Theatre District"
+    },
+    {
+      "pickup_location_id": 239,
+      "mean_pickups": 152.03170289855072,
+      "mae": 18.545549268141297,
+      "Zone": "Upper West Side South"
+    },
+    {
+      "pickup_location_id": 68,
+      "mean_pickups": 151.7889492753623,
+      "mae": 18.408050344463735,
+      "Zone": "East Chelsea"
+    },
+    {
+      "pickup_location_id": 48,
+      "mean_pickups": 131.92210144927537,
+      "mae": 17.748465828769024,
+      "Zone": "Clinton East"
+    },
+    {
+      "pickup_location_id": 163,
+      "mean_pickups": 141.94565217391303,
+      "mae": 17.641911200980598,
+      "Zone": "Midtown North"
+    },
+    {
+      "pickup_location_id": 249,
+      "mean_pickups": 125.22644927536231,
+      "mae": 17.23948475779597,
+      "Zone": "West Village"
+    },
+    {
+      "pickup_location_id": 170,
+      "mean_pickups": 145.93478260869566,
+      "mae": 17.18714398575598,
+      "Zone": "Murray Hill"
+    },
+    {
+      "pickup_location_id": 234,
+      "mean_pickups": 150.32608695652175,
+      "mae": 16.723390649006614,
+      "Zone": "Union Sq"
+    },
+    {
+      "pickup_location_id": 141,
+      "mean_pickups": 131.24365942028984,
+      "mae": 15.443684847110486,
+      "Zone": "Lenox Hill West"
+    },
+    {
+      "pickup_location_id": 164,
+      "mean_pickups": 113.01177536231884,
+      "mae": 15.013311348901738,
+      "Zone": "Midtown South"
+    },
+    {
+      "pickup_location_id": 140,
+      "mean_pickups": 117.27083333333333,
+      "mae": 13.836396105661255,
+      "Zone": "Lenox Hill East"
+    }
+  ],
+  "seed": 42,
   "python": "3.12.3",
   "java": "21.0.13.1",
   "versions": {
     "pyspark": "4.3.0",
     "matplotlib": "3.11.2",
-    "nbformat": "5.11.1",
-    "nbclient": "0.11.0",
-    "ipykernel": "7.4.0",
-    "numpy": "2.5.5"
+    "typst": "0.15.2"
   },
-  "elapsed_minutes": 12.59,
-  "reused_etl_checkpoints": true
+  "elapsed_minutes": 14.52
 }
