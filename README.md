@@ -1,50 +1,41 @@
 # NYC Taxi Flow
 
-One [PySpark Jupyter notebook](notebooks/nyc_yellow_taxi_2026.ipynb) for **streaming ETL and machine learning using three months of taxi records**.
-
-The repository contains **August–October 2026**. The notebook automatically selects the latest three uploaded monthly files.
+One [PySpark notebook](notebooks/nyc_yellow_taxi_2026.ipynb) for streaming ETL and hourly pickup prediction using **August–October 2026** Yellow Taxi records.
 
 ## Run in JupyterLab
 
-1. Upload the notebook, the three monthly Parquet files, and `taxi_zone_lookup.csv`. Keep the original `dataset/yellow_tripdata_2026/` folder structure.
-2. Set `DATA_DIR` in the first code cell to the dataset folder inside your container.
-3. Select **Run → Run All Cells**.
+1. Upload the notebook and `dataset/` folder into your container.
+2. Set `DATA_DIR` and `OUTPUT_DIR` in the first code cell to your container paths.
+3. Choose **Run → Run All Cells**, then save the notebook.
 
-The default output folder, `/home/jovyan/nyc_taxi_stream`, uses the container filesystem. Keep that folder to resume processing. Download any outputs needed before removing the container.
+The run used Spark 4.2.0, Python 3.13.16, and Java 21. Required libraries are already installed in the inspected container. See [requirements.txt](requirements.txt).
 
-## Workflow
+## Pipeline
 
 ```text
-Three monthly files → publish one at a time → readStream
-→ validation, cleaning, zone join → one Parquet output
+Three monthly files → incremental streaming ETL → Parquet
 → hourly summaries → Spark ML → baseline comparison
 ```
 
-The query runs while files arrive. Each complete file is copied outside the incoming directory, then atomically renamed into it. `maxFilesPerTrigger=1` bounds ingestion. The native Parquet sink and checkpoint track completed files and resume unchanged runs. Accepted and rejected records share one output, with a `quality` column identifying each outcome.
+Files arrive through atomic rename. Structured Streaming validates and cleans trips, joins pickup zones, and writes Parquet with quality reasons. Checkpoints track completed files.
 
-After replay, Spark builds an hourly table for five zones chosen from training data. The first two months train a small 15-tree gradient boosted regressor. The third month tests it against a training-mean baseline. Calendar features are known before the target hour. Learned preprocessing fits on training data only. Results, quality counts, plots, MAE, RMSE, and WAPE appear directly in the notebook.
+After replay, train on August–September and test on October. Five training-selected zones and calendar features feed a 15-tree gradient boosted regressor. The baseline uses training means by zone, hour, and weekday/weekend. Preprocessing fits on training data only.
 
-This is a historical file-arrival simulation. ETL uses Structured Streaming; analysis and ML run after the finite replay. The stream has no aggregation state, so it needs no event-time watermark. Records with the same trip under different filenames can remain duplicated. File retries use checkpoint recovery. Use a new output folder when changing code, selected months, or input files.
+## Executed results
 
-One stream output replaces the previous multiple full-data writes and month repartition. Three monthly files still contain millions of rows, so runtime depends on the container's CPU and storage.
+Nine code cells completed. Three micro-batches processed **11,578,854 records**: **10,881,476 accepted** and **697,378 rejected**. Invalid distance and duration caused most rejections.
 
-## Environment and verification
+| October test | MAE | RMSE | WAPE |
+| --- | ---: | ---: | ---: |
+| Training-mean baseline | 51.68 | 75.70 | 23.16% |
+| Gradient boosted model | 63.80 | 87.26 | 28.59% |
 
-The inspected `dmo-notebook` container has Spark 4.2, Java 21, Matplotlib, NumPy, and SciPy. The notebook adds the bundled Spark paths to the kernel automatically. No additional packages are required in that container. `requirements.txt` records its versions for reference.
+MAE and RMSE measure pickups per zone-hour. Model MAE was **23.45% higher** than baseline MAE, so the baseline performed better.
 
-The delivered notebook is unexecuted. Static checks cover notebook format and Python syntax. Streaming execution, runtime, and model results are left for your local run.
+Upper East Side South led observed pickups with **504,013**. Accepted trips averaged **3.70 miles** and **18.4 minutes**. Tables and plots are saved in the notebook.
 
-## Repository files
+## Outputs and limits
 
-```text
-README.md
-requirements.txt
-notebooks/nyc_yellow_taxi_2026.ipynb
-dataset/
-  README.md
-  taxi_zone_lookup.csv
-  yellow_tripdata_2026/
-    yellow_tripdata_2026-08.parquet
-    yellow_tripdata_2026-09.parquet
-    yellow_tripdata_2026-10.parquet
-```
+`OUTPUT_DIR` stores replay files, checkpoints, records, settings, and the model. Keep it to resume unchanged ingestion; use a fresh folder after input or ETL changes. Export outputs before removing the container. Restart recovery has not been separately tested.
+
+Duplicate trips can remain. Three months, five zones, and one holdout limit generalization. Pickup counts describe observed activity. See the [dataset notes](dataset/README.md).

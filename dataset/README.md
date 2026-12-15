@@ -1,22 +1,18 @@
-# Supplied dataset
+# Dataset
 
-The repository retains **August, September, and October 2026**, the three months used by this project. The notebook selects the latest three monthly files present, by filename.
+| Supplied input | Rows processed |
+| --- | ---: |
+| `yellow_tripdata_2026/yellow_tripdata_2026-08.parquet` | 3,336,716 |
+| `yellow_tripdata_2026/yellow_tripdata_2026-09.parquet` | 3,876,044 |
+| `yellow_tripdata_2026/yellow_tripdata_2026-10.parquet` | 4,366,094 |
+| **Total** | **11,578,854** |
 
-Upload these inputs in JupyterLab with this layout:
+`taxi_zone_lookup.csv` supplies pickup-zone names. Upload this folder and set the notebook's `DATA_DIR` to its container location.
 
-```text
-dataset/
-  taxi_zone_lookup.csv
-  yellow_tripdata_2026/
-    yellow_tripdata_2026-08.parquet
-    yellow_tripdata_2026-09.parquet
-    yellow_tripdata_2026-10.parquet
-```
+The notebook selects the latest three consecutive monthly files. Actual raw pickup timestamps range from **2009-01-01** to **2026-11-06**, showing why filenames alone cannot establish coverage. Pickup analysis is restricted to the selected August–October 2026 months.
 
-Set `DATA_DIR` to that folder inside the container. If you supply newer monthly files, the notebook selects the latest three and prints their months. It checks that they are consecutive and that the needed Parquet field types agree.
+Streaming ETL retained **10,881,476 accepted** paid-trip rows and **697,378 rejected** rows with reasons. Invalid distance accounted for **394,650** rejections and invalid duration for **259,239**. Pickup counts use valid pickup clocks independently of later fare and drop-off checks.
 
-Streaming ETL checks actual pickup timestamps against the selected months. Invalid clocks and implausible paid trips receive rejection reasons. Valid pickup counts remain independent of later fares and drop-offs. Original files stay in place; arriving copies and processed Parquet go under `OUTPUT_DIR`.
+Original files remain in place. Published copies and processed outputs go under `OUTPUT_DIR`. Identical trip rows are retained; checkpointing tracks consumed files. Records on every date do not establish complete vendor reporting.
 
-Some supplied records have timestamps outside the filename coverage. The notebook reports actual ranges and limits analysis to the selected months. Identical source rows are retained in this smaller version, while checkpointing prevents reprocessing already consumed files.
-
-Official reference — [NYC TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).
+Source reference — [NYC TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page). Results describe the supplied files, without a byte-for-byte comparison against the publisher.
