@@ -62,19 +62,15 @@ tmp/
 hs_err_pid*
 replay_pid*
 
-# Generated data and ML artifacts: retain only directory placeholders
-/data/**
-!/data/**/
-!/data/**/.gitkeep
-/artifacts/**
-!/artifacts/**/
-!/artifacts/**/.gitkeep
+# Generated datasets and models
+/data/
+/nyc_taxi_output/
+/nyc_taxi_stream/
 
 # Version only the intended raw inputs under dataset/
 /dataset/*
 !/dataset/README.md
 !/dataset/taxi_zone_lookup.csv
-!/dataset/data_dictionary_trip_records_yellow.pdf
 !/dataset/yellow_tripdata_2026/
 /dataset/yellow_tripdata_2026/*
 !/dataset/yellow_tripdata_2026/yellow_tripdata_2026-??.parquet

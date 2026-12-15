@@ -1,61 +1,50 @@
 # NYC Taxi Flow
 
-A compact PySpark project for the available **2026 NYC Yellow Taxi records**.
+One [PySpark Jupyter notebook](notebooks/nyc_yellow_taxi_2026.ipynb) for **streaming ETL and machine learning using three months of taxi records**.
 
-- [Executed notebook](notebooks/nyc_yellow_taxi_2026.ipynb)
-- [Project report (PDF)](reports/report.pdf) and [Typst source](reports/report.typ)
-- [Computed results and input hashes](reports/metrics.json)
+The repository contains **August–October 2026**. The notebook automatically selects the latest three uploaded monthly files.
 
-The notebook loads all local monthly files, checks and cleans trips, saves partitioned Parquet, explores taxi activity, and forecasts hourly pickups in busy zones. All record processing and machine learning use PySpark. Matplotlib draws small summaries; Typst builds the report from the same results JSON.
+## Run in JupyterLab
 
-## Run
+1. Upload the notebook, the three monthly Parquet files, and `taxi_zone_lookup.csv`. Keep the original `dataset/yellow_tripdata_2026/` folder structure.
+2. Set `DATA_DIR` in the first code cell to the dataset folder inside your container.
+3. Select **Run → Run All Cells**.
 
-Use Python 3.11-3.14, a full JDK 17/21 with `JAVA_HOME` set, and several GB of free scratch space. Linux or WSL2 is recommended on Windows.
+The default output folder, `/home/jovyan/nyc_taxi_stream`, uses the container filesystem. Keep that folder to resume processing. Download any outputs needed before removing the container.
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m pip install --no-deps -e .
-python -m nyc_taxi_flow.pipeline
+## Workflow
+
+```text
+Three monthly files → publish one at a time → readStream
+→ validation, cleaning, zone join → one Parquet output
+→ hourly summaries → Spark ML → baseline comparison
 ```
 
-This runs the notebook and rebuilds its PDF. You can also open the notebook with the same Python kernel and run all cells. Its first code cell contains the few editable settings. Set `rebuild = True` for a fresh ETL run; otherwise, matching input hashes, ETL code, and Spark version allow checkpoint reuse. Model training and evaluation always run.
+The query runs while files arrive. Each complete file is copied outside the incoming directory, then atomically renamed into it. `maxFilesPerTrigger=1` bounds ingestion. The native Parquet sink and checkpoint track completed files and resume unchanged runs. Accepted and rejected records share one output, with a `quality` column identifying each outcome.
 
-The prepared environment in this workspace can be used from an Ubuntu-24.04 terminal:
+After replay, Spark builds an hourly table for five zones chosen from training data. The first two months train a small 15-tree gradient boosted regressor. The third month tests it against a training-mean baseline. Calendar features are known before the target hour. Learned preprocessing fits on training data only. Results, quality counts, plots, MAE, RMSE, and WAPE appear directly in the notebook.
 
-```bash
-export JAVA_HOME="$(cat .cache/java_home.txt)"
-PYTHONPATH=src .venv-linux/bin/python -m nyc_taxi_flow.pipeline
+This is a historical file-arrival simulation. ETL uses Structured Streaming; analysis and ML run after the finite replay. The stream has no aggregation state, so it needs no event-time watermark. Records with the same trip under different filenames can remain duplicated. File retries use checkpoint recovery. Use a new output folder when changing code, selected months, or input files.
+
+One stream output replaces the previous multiple full-data writes and month repartition. Three monthly files still contain millions of rows, so runtime depends on the container's CPU and storage.
+
+## Environment and verification
+
+The inspected `dmo-notebook` container has Spark 4.2, Java 21, Matplotlib, NumPy, and SciPy. The notebook adds the bundled Spark paths to the kernel automatically. No additional packages are required in that container. `requirements.txt` records its versions for reference.
+
+The delivered notebook is unexecuted. Static checks cover notebook format and Python syntax. Streaming execution, runtime, and model results are left for your local run.
+
+## Repository files
+
+```text
+README.md
+requirements.txt
+notebooks/nyc_yellow_taxi_2026.ipynb
+dataset/
+  README.md
+  taxi_zone_lookup.csv
+  yellow_tripdata_2026/
+    yellow_tripdata_2026-08.parquet
+    yellow_tripdata_2026-09.parquet
+    yellow_tripdata_2026-10.parquet
 ```
-
-To rebuild only the PDF with a Typst CLI:
-
-```bash
-typst compile --root . reports/report.typ reports/report.pdf
-```
-
-## Project files
-
-| Location | Purpose |
-| --- | --- |
-| `notebooks/` | Main workflow, explanations, figures, and conclusions |
-| `src/nyc_taxi_flow/etl.py` | Loading, validation, cleaning, and zone joins |
-| `src/nyc_taxi_flow/forecast.py` | Historical features, Spark ML, and evaluation |
-| `src/nyc_taxi_flow/pipeline.py` | Notebook runner |
-| `tests/` | Small Spark fixtures for schemas, cleaning, storage, and leakage checks |
-| `reports/` | Typst/PDF report, figures, and computed results |
-| `dataset/` | Original inputs, retained in Git |
-| `data/`, `artifacts/` | Generated Parquet, models, and forecasts; ignored by Git |
-
-## Checks and scope
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-The notebook also reconciles row counts, checks source-day coverage and chronological split boundaries, and verifies predictions after reloading the saved model. The tests do not require the full dataset.
-
-The supplied files cover **January-October**, not the full year. Pickup records are a proxy for taxi activity, not passenger totals or unmet demand. Recorded charges are not driver income. See [dataset notes](dataset/README.md) and the report for cleaning rules, model results, and limitations.
-
-Raw files are preserved. Virtual environments, caches, Spark runtime files, generated data/models, and local settings stay out of Git. The notebook, report, figures, and source inputs are intended to be committed.

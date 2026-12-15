@@ -1,35 +1,22 @@
-# Source dataset
+# Supplied dataset
 
-These existing input files are intentionally versioned with the project. Preserve
-them as source inputs; write processed results to `data/`.
+The repository retains **August, September, and October 2026**, the three months used by this project. The notebook selects the latest three monthly files present, by filename.
 
-| Files | Purpose | Present in this checkout |
-| --- | --- | --- |
-| `yellow_tripdata_2026/yellow_tripdata_2026-??.parquet` | Monthly Yellow Taxi trips | January-October 2026, 10 files |
-| `taxi_zone_lookup.csv` | Taxi zone reference lookup | 1 file |
-| `data_dictionary_trip_records_yellow.pdf` | Yellow Taxi field reference | 1 file |
+Upload these inputs in JupyterLab with this layout:
 
-Inventory checked on **2026-12-12**. November and December files are absent;
-this is not a complete twelve-month dataset. The notebook audits actual pickup
-years and covered months with Spark, rather than trusting the filenames.
+```text
+dataset/
+  taxi_zone_lookup.csv
+  yellow_tripdata_2026/
+    yellow_tripdata_2026-08.parquet
+    yellow_tripdata_2026-09.parquet
+    yellow_tripdata_2026-10.parquet
+```
 
-The supplied files contain a small number of older-year timestamps and records
-spilling into adjacent months. The pipeline excludes older pickup years and
-unloaded months from analysis. It retains within-coverage month corrections.
-`request_source` appears from June onwards; earlier files receive a null column
-when schemas are combined. NYC wall-clock timestamps are preserved as
-`timestamp_ntz`.
+Set `DATA_DIR` to that folder inside the container. If you supply newer monthly files, the notebook selects the latest three and prints their months. It checks that they are consecutive and that the needed Parquet field types agree.
 
-Official source reference: [NYC TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).
-The local files were already supplied in the repository. The pipeline does not
-download, replace, or change them, and no byte-for-byte comparison against the
-publisher is claimed. SHA-256 hashes for the monthly files and lookup are recorded
-in `reports/metrics.json`. TLC publishes monthly Parquet files, typically with a
-two-month delay.
+Streaming ETL checks actual pickup timestamps against the selected months. Invalid clocks and implausible paid trips receive rejection reasons. Valid pickup counts remain independent of later fares and drop-offs. Original files stay in place; arriving copies and processed Parquet go under `OUTPUT_DIR`.
 
-When later adding monthly files, retain the naming convention and verify the
-actual pickup timestamps, schema, source, and file size. The directory name alone
-does not establish the data year. Document any revisions here.
+Some supplied records have timestamps outside the filename coverage. The notebook reports actual ranges and limits analysis to the selected months. Identical source rows are retained in this smaller version, while checkpointing prevents reprocessing already consumed files.
 
-Only the listed input types are allowed under `dataset/` by `.gitignore`.
-Do not save cleaned data, feature tables, or model output in this directory.
+Official reference — [NYC TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).
