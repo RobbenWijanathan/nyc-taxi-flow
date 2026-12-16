@@ -4,3 +4,5 @@
 # Preserve source binary files byte-for-byte; use ordinary Git storage
 *.parquet -text -diff
 *.pdf -text -diff
+*.png -text -diff
+*.pptx -text -diff

@@ -1,11 +1,13 @@
 # Dataset
 
-| Supplied input | Rows processed |
-| --- | ---: |
-| `yellow_tripdata_2026/yellow_tripdata_2026-08.parquet` | 3,336,716 |
-| `yellow_tripdata_2026/yellow_tripdata_2026-09.parquet` | 3,876,044 |
-| `yellow_tripdata_2026/yellow_tripdata_2026-10.parquet` | 4,366,094 |
-| **Total** | **11,578,854** |
+| Supplied input | Rows processed | Size (MiB) |
+| --- | ---: | ---: |
+| `yellow_tripdata_2026/yellow_tripdata_2026-08.parquet` | 3,336,716 | 56.31 |
+| `yellow_tripdata_2026/yellow_tripdata_2026-09.parquet` | 3,876,044 | 64.25 |
+| `yellow_tripdata_2026/yellow_tripdata_2026-10.parquet` | 4,366,094 | 71.56 |
+| **Total** | **11,578,854** | **192.12** |
+
+These source files, the lookup, and the GeoJSON are intentionally included in Git. Each file is below GitHub's 100 MiB limit; the monthly files trigger its 50 MiB warning. Runtime copies and processed data belong in `OUTPUT_DIR`, outside this folder.
 
 `taxi_zone_lookup.csv` supplies pickup-zone names. Upload this folder and set the notebook's `DATA_DIR` to its container location.
 

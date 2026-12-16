@@ -1,63 +1,64 @@
 # NYC Taxi Flow
 
-One [PySpark notebook](notebooks/nyc_yellow_taxi_2026.ipynb) for streaming ETL and hourly pickup prediction using **August–October 2026** Yellow Taxi records.
+One self-contained [PySpark notebook](notebooks/nyc_yellow_taxi_2026.ipynb) for streaming ETL, historical analysis, and hourly pickup prediction using **August–October 2026** Yellow Taxi records.
 
 ## Run in JupyterLab
 
-1. Upload the notebook and `dataset/` folder into your container.
-2. Set `DATA_DIR` and `OUTPUT_DIR` in the first code cell to your container paths.
+1. Upload `notebooks/nyc_yellow_taxi_2026.ipynb` and the complete `dataset/` folder into your JupyterLab container.
+2. Set `DATA_DIR` and `OUTPUT_DIR` in the notebook's first code cell to absolute paths inside the container. Keep outputs outside the dataset folder.
 3. Choose **Run → Run All Cells**, then save the notebook.
 
-The run used Spark 4.2.0, Python 3.13.16, and Java 21. Required libraries are already installed in the inspected container. See [requirements.txt](requirements.txt).
+The inspected container provides Spark 4.2.0, Python 3.13.16, Java 21, and the libraries listed in [requirements.txt](requirements.txt). The notebook uses its bundled Spark installation. No downloads, separate scripts, or host terminal commands are needed.
 
-## Pipeline
+## Workflow
 
 ```text
-Three monthly files → incremental streaming ETL → Parquet
-→ hourly summaries → Spark ML → baseline comparison
+Three supplied Parquet files → local file replay → Structured Streaming ETL
+→ checkpointed Parquet records → historical EDA → Spark ML evaluation
 ```
 
-Files arrive through atomic rename. Structured Streaming validates and cleans trips, joins pickup zones, and writes Parquet with quality reasons. Checkpoints track completed files.
+Complete monthly files are published by atomic rename, one file per micro-batch. Spark validates trips, derives duration, joins pickup-zone names, and retains both accepted and rejected rows with quality reasons. This is a simulation using historical records, with streaming ingestion and ETL. EDA and model training run in batch after replay.
 
-After replay, train on August–September and test on October. Five training-selected zones and calendar features feed a 15-tree gradient boosted regressor. The baseline uses training means by zone, hour, and weekday/weekend. Preprocessing fits on training data only.
+The model predicts hourly pickups in five zones chosen using training data. August–September train a 15-tree gradient boosted regressor; October is the chronological test set. Features use zone and calendar information. Learned preprocessing and the zone/hour/weekend mean baseline fit only on training data.
 
-## Executed results
+## Saved results
 
-The stream processed **11,578,854 records** in three micro-batches: **10,881,476 accepted** and **697,378 rejected**. Invalid distance and duration caused most rejections.
+| Records | Count |
+| --- | ---: |
+| Input | 11,578,854 |
+| Accepted paid trips | 10,881,476 |
+| Rejected, retained with reasons | 697,378 |
 
 | October test | MAE | RMSE | WAPE |
 | --- | ---: | ---: | ---: |
 | Training-mean baseline | 51.68 | 75.70 | 23.16% |
 | Gradient boosted model | 63.80 | 87.26 | 28.59% |
 
-MAE and RMSE measure pickups per zone-hour. Model MAE was **23.45% higher** than baseline MAE, so the baseline performed better.
+MAE and RMSE measure pickups per zone-hour. The baseline performed better: model MAE was **23.45% higher**.
 
-Upper East Side South led observed pickups with **504,013**. Accepted trips averaged **3.70 miles** and **18.4 minutes**. Tables and plots are saved in the notebook.
+Mean daily pickups rose **30.9%** from August to October. Manhattan accounted for **87.4%** of NYC-mapped pickups. Trips of 10+ miles represented **8.0%** of accepted trips and **21.3%** of recorded charges. The notebook contains the calculations, interpretations, and nine analysis figures.
 
-## Presentation figures
+## Repository
 
-Nine 220 dpi PNGs are saved in [reports/figures](reports/figures). Each notebook analysis includes a question, Spark calculation, interpretation, period, and population. Eight figures describe historical August–October records after replay; one evaluates October forecasts. The geographic analyses use the supplied local `dataset/taxi_zones.geojson` and the borough lookup.
+```text
+dataset/                     Original Parquet files, zone lookup, boundaries, data notes
+notebooks/
+  nyc_yellow_taxi_2026.ipynb   Complete pipeline and saved outputs
+reports/
+  figures/                   Nine notebook figures and two slide crops
+  maps/                      Presentation map, editable SVG, and aggregate counts
+  presentation/              Final sections 05–06 deck and presentation notes
+requirements.txt             Reference Python dependency versions
+```
 
-Mean daily pickups rose **30.9%** from August to October. Thursday at **18:00** was the busiest average weekday-hour. Trips of 10+ miles accounted for **8.0% of accepted trips** and **21.3% of recorded charges**.
+The dataset is intentionally tracked in ordinary Git. Its three Parquet files are **56.31, 64.25, and 71.56 MiB**. They exceed GitHub's 50 MiB warning threshold but remain below its 100 MiB file limit. Push them with Git; the browser upload limit is 25 MiB. See [GitHub's limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) and the [dataset notes](dataset/README.md).
 
-Manhattan accounted for **87.4% of NYC-mapped pickups**. Brooklyn's mean daily pickups were **107.1% higher on weekends** than weekdays, while Manhattan changed by **+0.3%**. These comparisons use observed records and adjust for the number of dates.
+## Outputs and limitations
 
-| Figure | Question |
-| --- | --- |
-| [Daily activity](reports/figures/01_daily_activity.png) | How does activity change across months? |
-| [Weekday and hour](reports/figures/02_weekday_hour_activity.png) | Which weekday-hour combinations are busiest? |
-| [Pickup hotspots](reports/figures/03_pickup_hotspots.png) | Where are pickups concentrated? |
-| [Airport trips](reports/figures/04_airport_trip_mix.png) | How do airport distances and charges differ? |
-| [Distance and charges](reports/figures/05_distance_charge_shares.png) | How much do long trips contribute to charges? |
-| [Duration by hour](reports/figures/06_duration_by_hour.png) | How does duration vary for similar-distance trips? |
-| [Forecast diagnostics](reports/figures/07_forecast_diagnostics.png) | When does the model miss observed activity? |
-| [NYC pickup map](reports/figures/08_nyc_pickup_map.png) | How are pickups distributed across zones and boroughs? |
-| [Borough weekend shift](reports/figures/09_borough_weekend_shift.png) | Which boroughs gain or lose weekend activity per date? |
+`OUTPUT_DIR` stores incoming files, staging, checkpoints, processed records, replay settings, and the model. `FIGURE_DIR` stores PNGs under `reports/figures/`. Runtime outputs, environments, credentials, caches, and presentation build files are ignored; selected figures and final presentation assets are retained.
 
-## Outputs and limits
+Rerun with unchanged inputs, settings, and `OUTPUT_DIR` to resume ingestion. Use a fresh output folder after input or ETL changes. Export runtime outputs before removing the container. File checkpoints prevent repeated ingestion of the same published file; identical trip records can still remain.
 
-`OUTPUT_DIR` stores replay files, checkpoints, records, settings, and the model. `FIGURE_DIR` stores slide figures alongside the uploaded project. Keep outputs to resume unchanged ingestion; use a fresh folder after input or ETL changes. Export outputs before removing the container.
+Pickup counts describe observed activity, and recorded charges are passenger payments rather than driver income. Valid pickup counts are independent of later trip-quality checks. Maps show counts, not density or unmet demand. Three months, five modeled zones, and one test month limit generalization. There are no event-time watermark aggregates or incremental model updates.
 
-All **17 code cells** completed in the existing container using its saved stream checkpoint. Original cleaning totals and model scores were preserved. Geographic charts cover the five NYC boroughs and report excluded pickup records separately. Map colors show counts on a log scale; they do not measure pickup density or unmet demand.
-
-Duplicate trips can remain. Three months, five zones, and one holdout limit generalization. Pickup counts describe observed activity. See the [dataset notes](dataset/README.md).
+Verification in the inspected container completed all 17 code cells from fresh outputs and reproduced the saved row counts, scores, and nine figures. A checkpoint restart added no rows, and the reloaded model produced identical predictions. The repository's saved notebook and figures were not overwritten.

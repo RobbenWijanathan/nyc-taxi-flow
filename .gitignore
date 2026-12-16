@@ -20,6 +20,8 @@ htmlcov/
 # Packaging output
 build/
 dist/
+.build/
+.chart-data-*/
 *.egg-info/
 *.egg
 .eggs/
@@ -31,8 +33,13 @@ pip-wheel-metadata/
 !.env.example
 credentials/
 .secrets/
+.aws/
+.azure/
+.gcp/
 *.pem
 *.key
+*.p12
+*.pfx
 
 # Editor, OS, and temporary files
 .vscode/
@@ -57,6 +64,7 @@ spark-events/
 checkpoints/
 logs/
 tmp/
+/output/
 *.log
 *.crc
 hs_err_pid*
@@ -66,6 +74,7 @@ replay_pid*
 /data/
 /nyc_taxi_output/
 /nyc_taxi_stream/
+/models/
 
 # Version only the intended raw inputs under dataset/
 /dataset/*
