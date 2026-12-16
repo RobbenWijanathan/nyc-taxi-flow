@@ -1,0 +1,15 @@
+{
+ const s=await template(8,'body',6);kicker(s,'05  ACTIVITY PATTERNS');heading(s,'Weekends shift the map','Brooklyn +107.1%, Manhattan +0.3% in mean daily pickups');
+ const rs=[...geo.boroughs].sort((a,b)=>a.change-b.change);
+ text(s,'Panel heading','Weekend change vs weekday',108,490,1000,45,23);
+ chart(s,'bar',{position:{left:108,top:554,width:1040,height:350},categories:rs.map(x=>x.borough),series:[{name:'Relative change in daily pickups',values:rs.map(x=>x.change),valuesFormatCode:'+0.0%;-0.0%;0.0%',fill:C.amber,points:[{idx:4,fill:C.burnt}]}],barOptions:{direction:'bar',grouping:'clustered',gapWidth:70},hasLegend:false,xAxis:{...axis,majorGridlines:null,textStyle:{fontSize:'20pt',typeface:BODY,fill:C.ink}},yAxis:{...axis,min:0,max:1.3,majorUnit:.25,numberFormatCode:'0%'},dataLabels:{...lbl('+0.0%;-0.0%;0.0%'),textStyle:{fontSize:'20pt',typeface:BODY,fill:C.ink}}});
+ text(s,'Panel heading','Mean pickups per date',1220,490,600,45,23,BOLD,true);
+ const order=['Brooklyn','Bronx','Staten Island','Queens','Manhattan'];
+ const values=[['Borough','Weekday','Weekend'],...order.map(name=>{const x=geo.boroughs.find(x=>x.borough===name);return[name,x.weekday_mean.toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1}),x.weekend_mean.toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1})]})];
+ const t=s.tables.add({rows:6,columns:3,left:1220,top:550,width:590,height:330,columnWidths:[220,185,185],values});
+ t.styleOptions={headerRow:false,bandedRows:false};t.borders.assign({fill:C.grid,width:.5,style:'solid'});
+ for(let r=0;r<6;r++)for(let c=0;c<3;c++){
+  const cell=t.getCell(r,c);cell.fill=r===0?'#E5E1D8':C.bg;cell.text.style={fontSize:'17pt',typeface:BODY,color:C.ink,bold:r===0,alignment:c?'right':'left',insets:8,verticalAlignment:'middle'};
+ }
+ footer(s,'Source: Project EDA 6.3b, Aug–Oct 2026. Valid NYC-mapped pickups. 65 weekday dates and 27 weekend dates. Each borough uses its own weekday mean as the baseline.');
+}

@@ -1,0 +1,1116 @@
+{
+  "zones": [
+    {
+      "zone_id": 1,
+      "pickups": 1402
+    },
+    {
+      "zone_id": 2,
+      "pickups": 27
+    },
+    {
+      "zone_id": 3,
+      "pickups": 464
+    },
+    {
+      "zone_id": 4,
+      "pickups": 55925
+    },
+    {
+      "zone_id": 5,
+      "pickups": 13
+    },
+    {
+      "zone_id": 6,
+      "pickups": 286
+    },
+    {
+      "zone_id": 7,
+      "pickups": 27117
+    },
+    {
+      "zone_id": 8,
+      "pickups": 181
+    },
+    {
+      "zone_id": 9,
+      "pickups": 276
+    },
+    {
+      "zone_id": 10,
+      "pickups": 3421
+    },
+    {
+      "zone_id": 11,
+      "pickups": 261
+    },
+    {
+      "zone_id": 12,
+      "pickups": 3784
+    },
+    {
+      "zone_id": 13,
+      "pickups": 77044
+    },
+    {
+      "zone_id": 14,
+      "pickups": 2615
+    },
+    {
+      "zone_id": 15,
+      "pickups": 306
+    },
+    {
+      "zone_id": 16,
+      "pickups": 526
+    },
+    {
+      "zone_id": 17,
+      "pickups": 10112
+    },
+    {
+      "zone_id": 18,
+      "pickups": 1359
+    },
+    {
+      "zone_id": 19,
+      "pickups": 595
+    },
+    {
+      "zone_id": 20,
+      "pickups": 806
+    },
+    {
+      "zone_id": 21,
+      "pickups": 446
+    },
+    {
+      "zone_id": 22,
+      "pickups": 669
+    },
+    {
+      "zone_id": 23,
+      "pickups": 112
+    },
+    {
+      "zone_id": 24,
+      "pickups": 38449
+    },
+    {
+      "zone_id": 25,
+      "pickups": 14994
+    },
+    {
+      "zone_id": 26,
+      "pickups": 995
+    },
+    {
+      "zone_id": 27,
+      "pickups": 112
+    },
+    {
+      "zone_id": 28,
+      "pickups": 1947
+    },
+    {
+      "zone_id": 29,
+      "pickups": 395
+    },
+    {
+      "zone_id": 30,
+      "pickups": 49
+    },
+    {
+      "zone_id": 31,
+      "pickups": 255
+    },
+    {
+      "zone_id": 32,
+      "pickups": 648
+    },
+    {
+      "zone_id": 33,
+      "pickups": 16548
+    },
+    {
+      "zone_id": 34,
+      "pickups": 2774
+    },
+    {
+      "zone_id": 35,
+      "pickups": 2705
+    },
+    {
+      "zone_id": 36,
+      "pickups": 11715
+    },
+    {
+      "zone_id": 37,
+      "pickups": 18485
+    },
+    {
+      "zone_id": 38,
+      "pickups": 453
+    },
+    {
+      "zone_id": 39,
+      "pickups": 3526
+    },
+    {
+      "zone_id": 40,
+      "pickups": 6110
+    },
+    {
+      "zone_id": 41,
+      "pickups": 55187
+    },
+    {
+      "zone_id": 42,
+      "pickups": 39357
+    },
+    {
+      "zone_id": 43,
+      "pickups": 136546
+    },
+    {
+      "zone_id": 44,
+      "pickups": 16
+    },
+    {
+      "zone_id": 45,
+      "pickups": 31484
+    },
+    {
+      "zone_id": 46,
+      "pickups": 166
+    },
+    {
+      "zone_id": 47,
+      "pickups": 1073
+    },
+    {
+      "zone_id": 48,
+      "pickups": 267803
+    },
+    {
+      "zone_id": 49,
+      "pickups": 11161
+    },
+    {
+      "zone_id": 50,
+      "pickups": 94462
+    },
+    {
+      "zone_id": 51,
+      "pickups": 1321
+    },
+    {
+      "zone_id": 52,
+      "pickups": 5161
+    },
+    {
+      "zone_id": 53,
+      "pickups": 726
+    },
+    {
+      "zone_id": 54,
+      "pickups": 1669
+    },
+    {
+      "zone_id": 55,
+      "pickups": 862
+    },
+    {
+      "zone_id": 56,
+      "pickups": 2693
+    },
+    {
+      "zone_id": 57,
+      "pickups": 341
+    },
+    {
+      "zone_id": 58,
+      "pickups": 116
+    },
+    {
+      "zone_id": 59,
+      "pickups": 59
+    },
+    {
+      "zone_id": 60,
+      "pickups": 895
+    },
+    {
+      "zone_id": 61,
+      "pickups": 13983
+    },
+    {
+      "zone_id": 62,
+      "pickups": 3570
+    },
+    {
+      "zone_id": 63,
+      "pickups": 1838
+    },
+    {
+      "zone_id": 64,
+      "pickups": 316
+    },
+    {
+      "zone_id": 65,
+      "pickups": 16644
+    },
+    {
+      "zone_id": 66,
+      "pickups": 16731
+    },
+    {
+      "zone_id": 67,
+      "pickups": 623
+    },
+    {
+      "zone_id": 68,
+      "pickups": 310067
+    },
+    {
+      "zone_id": 69,
+      "pickups": 2622
+    },
+    {
+      "zone_id": 70,
+      "pickups": 24513
+    },
+    {
+      "zone_id": 71,
+      "pickups": 2463
+    },
+    {
+      "zone_id": 72,
+      "pickups": 2678
+    },
+    {
+      "zone_id": 73,
+      "pickups": 190
+    },
+    {
+      "zone_id": 74,
+      "pickups": 50502
+    },
+    {
+      "zone_id": 75,
+      "pickups": 90553
+    },
+    {
+      "zone_id": 76,
+      "pickups": 4497
+    },
+    {
+      "zone_id": 77,
+      "pickups": 1260
+    },
+    {
+      "zone_id": 78,
+      "pickups": 1372
+    },
+    {
+      "zone_id": 79,
+      "pickups": 321334
+    },
+    {
+      "zone_id": 80,
+      "pickups": 20587
+    },
+    {
+      "zone_id": 81,
+      "pickups": 863
+    },
+    {
+      "zone_id": 82,
+      "pickups": 5063
+    },
+    {
+      "zone_id": 83,
+      "pickups": 2576
+    },
+    {
+      "zone_id": 84,
+      "pickups": 19
+    },
+    {
+      "zone_id": 85,
+      "pickups": 2485
+    },
+    {
+      "zone_id": 86,
+      "pickups": 524
+    },
+    {
+      "zone_id": 87,
+      "pickups": 99031
+    },
+    {
+      "zone_id": 88,
+      "pickups": 48110
+    },
+    {
+      "zone_id": 89,
+      "pickups": 6105
+    },
+    {
+      "zone_id": 90,
+      "pickups": 178052
+    },
+    {
+      "zone_id": 91,
+      "pickups": 2177
+    },
+    {
+      "zone_id": 92,
+      "pickups": 3323
+    },
+    {
+      "zone_id": 93,
+      "pickups": 15324
+    },
+    {
+      "zone_id": 94,
+      "pickups": 605
+    },
+    {
+      "zone_id": 95,
+      "pickups": 5421
+    },
+    {
+      "zone_id": 96,
+      "pickups": 153
+    },
+    {
+      "zone_id": 97,
+      "pickups": 17660
+    },
+    {
+      "zone_id": 98,
+      "pickups": 364
+    },
+    {
+      "zone_id": 99,
+      "pickups": 5
+    },
+    {
+      "zone_id": 100,
+      "pickups": 151510
+    },
+    {
+      "zone_id": 101,
+      "pickups": 506
+    },
+    {
+      "zone_id": 102,
+      "pickups": 1185
+    },
+    {
+      "zone_id": 105,
+      "pickups": 2
+    },
+    {
+      "zone_id": 106,
+      "pickups": 3897
+    },
+    {
+      "zone_id": 107,
+      "pickups": 213334
+    },
+    {
+      "zone_id": 108,
+      "pickups": 268
+    },
+    {
+      "zone_id": 109,
+      "pickups": 43
+    },
+    {
+      "zone_id": 111,
+      "pickups": 27
+    },
+    {
+      "zone_id": 112,
+      "pickups": 23015
+    },
+    {
+      "zone_id": 113,
+      "pickups": 158761
+    },
+    {
+      "zone_id": 114,
+      "pickups": 163845
+    },
+    {
+      "zone_id": 115,
+      "pickups": 85
+    },
+    {
+      "zone_id": 116,
+      "pickups": 28453
+    },
+    {
+      "zone_id": 117,
+      "pickups": 466
+    },
+    {
+      "zone_id": 118,
+      "pickups": 95
+    },
+    {
+      "zone_id": 119,
+      "pickups": 2190
+    },
+    {
+      "zone_id": 120,
+      "pickups": 278
+    },
+    {
+      "zone_id": 121,
+      "pickups": 924
+    },
+    {
+      "zone_id": 122,
+      "pickups": 557
+    },
+    {
+      "zone_id": 123,
+      "pickups": 508
+    },
+    {
+      "zone_id": 124,
+      "pickups": 1101
+    },
+    {
+      "zone_id": 125,
+      "pickups": 58358
+    },
+    {
+      "zone_id": 126,
+      "pickups": 1411
+    },
+    {
+      "zone_id": 127,
+      "pickups": 6152
+    },
+    {
+      "zone_id": 128,
+      "pickups": 581
+    },
+    {
+      "zone_id": 129,
+      "pickups": 10516
+    },
+    {
+      "zone_id": 130,
+      "pickups": 6460
+    },
+    {
+      "zone_id": 131,
+      "pickups": 1008
+    },
+    {
+      "zone_id": 132,
+      "pickups": 456478
+    },
+    {
+      "zone_id": 133,
+      "pickups": 2015
+    },
+    {
+      "zone_id": 134,
+      "pickups": 2251
+    },
+    {
+      "zone_id": 135,
+      "pickups": 870
+    },
+    {
+      "zone_id": 136,
+      "pickups": 1009
+    },
+    {
+      "zone_id": 137,
+      "pickups": 137322
+    },
+    {
+      "zone_id": 138,
+      "pickups": 304388
+    },
+    {
+      "zone_id": 139,
+      "pickups": 407
+    },
+    {
+      "zone_id": 140,
+      "pickups": 233644
+    },
+    {
+      "zone_id": 141,
+      "pickups": 256936
+    },
+    {
+      "zone_id": 142,
+      "pickups": 332231
+    },
+    {
+      "zone_id": 143,
+      "pickups": 138040
+    },
+    {
+      "zone_id": 144,
+      "pickups": 129505
+    },
+    {
+      "zone_id": 145,
+      "pickups": 29415
+    },
+    {
+      "zone_id": 146,
+      "pickups": 14879
+    },
+    {
+      "zone_id": 147,
+      "pickups": 911
+    },
+    {
+      "zone_id": 148,
+      "pickups": 167913
+    },
+    {
+      "zone_id": 149,
+      "pickups": 385
+    },
+    {
+      "zone_id": 150,
+      "pickups": 252
+    },
+    {
+      "zone_id": 151,
+      "pickups": 96099
+    },
+    {
+      "zone_id": 152,
+      "pickups": 19254
+    },
+    {
+      "zone_id": 153,
+      "pickups": 454
+    },
+    {
+      "zone_id": 154,
+      "pickups": 139
+    },
+    {
+      "zone_id": 155,
+      "pickups": 1004
+    },
+    {
+      "zone_id": 156,
+      "pickups": 47
+    },
+    {
+      "zone_id": 157,
+      "pickups": 5354
+    },
+    {
+      "zone_id": 158,
+      "pickups": 120181
+    },
+    {
+      "zone_id": 159,
+      "pickups": 2918
+    },
+    {
+      "zone_id": 160,
+      "pickups": 1381
+    },
+    {
+      "zone_id": 161,
+      "pickups": 453816
+    },
+    {
+      "zone_id": 162,
+      "pickups": 339642
+    },
+    {
+      "zone_id": 163,
+      "pickups": 278346
+    },
+    {
+      "zone_id": 164,
+      "pickups": 231715
+    },
+    {
+      "zone_id": 165,
+      "pickups": 762
+    },
+    {
+      "zone_id": 166,
+      "pickups": 80420
+    },
+    {
+      "zone_id": 167,
+      "pickups": 1694
+    },
+    {
+      "zone_id": 168,
+      "pickups": 8414
+    },
+    {
+      "zone_id": 169,
+      "pickups": 1659
+    },
+    {
+      "zone_id": 170,
+      "pickups": 299803
+    },
+    {
+      "zone_id": 171,
+      "pickups": 560
+    },
+    {
+      "zone_id": 172,
+      "pickups": 95
+    },
+    {
+      "zone_id": 173,
+      "pickups": 1533
+    },
+    {
+      "zone_id": 174,
+      "pickups": 1184
+    },
+    {
+      "zone_id": 175,
+      "pickups": 333
+    },
+    {
+      "zone_id": 176,
+      "pickups": 40
+    },
+    {
+      "zone_id": 177,
+      "pickups": 4080
+    },
+    {
+      "zone_id": 178,
+      "pickups": 292
+    },
+    {
+      "zone_id": 179,
+      "pickups": 10962
+    },
+    {
+      "zone_id": 180,
+      "pickups": 752
+    },
+    {
+      "zone_id": 181,
+      "pickups": 13235
+    },
+    {
+      "zone_id": 182,
+      "pickups": 1315
+    },
+    {
+      "zone_id": 183,
+      "pickups": 376
+    },
+    {
+      "zone_id": 184,
+      "pickups": 115
+    },
+    {
+      "zone_id": 185,
+      "pickups": 693
+    },
+    {
+      "zone_id": 186,
+      "pickups": 357860
+    },
+    {
+      "zone_id": 187,
+      "pickups": 22
+    },
+    {
+      "zone_id": 188,
+      "pickups": 6733
+    },
+    {
+      "zone_id": 189,
+      "pickups": 5644
+    },
+    {
+      "zone_id": 190,
+      "pickups": 852
+    },
+    {
+      "zone_id": 191,
+      "pickups": 1221
+    },
+    {
+      "zone_id": 192,
+      "pickups": 554
+    },
+    {
+      "zone_id": 193,
+      "pickups": 10194
+    },
+    {
+      "zone_id": 194,
+      "pickups": 774
+    },
+    {
+      "zone_id": 195,
+      "pickups": 4937
+    },
+    {
+      "zone_id": 196,
+      "pickups": 2117
+    },
+    {
+      "zone_id": 197,
+      "pickups": 3480
+    },
+    {
+      "zone_id": 198,
+      "pickups": 5118
+    },
+    {
+      "zone_id": 199,
+      "pickups": 7
+    },
+    {
+      "zone_id": 200,
+      "pickups": 1270
+    },
+    {
+      "zone_id": 201,
+      "pickups": 275
+    },
+    {
+      "zone_id": 202,
+      "pickups": 1700
+    },
+    {
+      "zone_id": 203,
+      "pickups": 610
+    },
+    {
+      "zone_id": 204,
+      "pickups": 13
+    },
+    {
+      "zone_id": 205,
+      "pickups": 1130
+    },
+    {
+      "zone_id": 206,
+      "pickups": 93
+    },
+    {
+      "zone_id": 207,
+      "pickups": 1197
+    },
+    {
+      "zone_id": 208,
+      "pickups": 1056
+    },
+    {
+      "zone_id": 209,
+      "pickups": 30613
+    },
+    {
+      "zone_id": 210,
+      "pickups": 571
+    },
+    {
+      "zone_id": 211,
+      "pickups": 100838
+    },
+    {
+      "zone_id": 212,
+      "pickups": 1557
+    },
+    {
+      "zone_id": 213,
+      "pickups": 2116
+    },
+    {
+      "zone_id": 214,
+      "pickups": 128
+    },
+    {
+      "zone_id": 215,
+      "pickups": 2245
+    },
+    {
+      "zone_id": 216,
+      "pickups": 5702
+    },
+    {
+      "zone_id": 217,
+      "pickups": 1506
+    },
+    {
+      "zone_id": 218,
+      "pickups": 715
+    },
+    {
+      "zone_id": 219,
+      "pickups": 1516
+    },
+    {
+      "zone_id": 220,
+      "pickups": 1935
+    },
+    {
+      "zone_id": 221,
+      "pickups": 162
+    },
+    {
+      "zone_id": 222,
+      "pickups": 494
+    },
+    {
+      "zone_id": 223,
+      "pickups": 9604
+    },
+    {
+      "zone_id": 224,
+      "pickups": 34056
+    },
+    {
+      "zone_id": 225,
+      "pickups": 9934
+    },
+    {
+      "zone_id": 226,
+      "pickups": 21070
+    },
+    {
+      "zone_id": 227,
+      "pickups": 999
+    },
+    {
+      "zone_id": 228,
+      "pickups": 5538
+    },
+    {
+      "zone_id": 229,
+      "pickups": 186141
+    },
+    {
+      "zone_id": 230,
+      "pickups": 316772
+    },
+    {
+      "zone_id": 231,
+      "pickups": 167237
+    },
+    {
+      "zone_id": 232,
+      "pickups": 41949
+    },
+    {
+      "zone_id": 233,
+      "pickups": 125702
+    },
+    {
+      "zone_id": 234,
+      "pickups": 299539
+    },
+    {
+      "zone_id": 235,
+      "pickups": 1768
+    },
+    {
+      "zone_id": 236,
+      "pickups": 441813
+    },
+    {
+      "zone_id": 237,
+      "pickups": 504013
+    },
+    {
+      "zone_id": 238,
+      "pickups": 217357
+    },
+    {
+      "zone_id": 239,
+      "pickups": 295545
+    },
+    {
+      "zone_id": 240,
+      "pickups": 266
+    },
+    {
+      "zone_id": 241,
+      "pickups": 1338
+    },
+    {
+      "zone_id": 242,
+      "pickups": 767
+    },
+    {
+      "zone_id": 243,
+      "pickups": 13998
+    },
+    {
+      "zone_id": 244,
+      "pickups": 32750
+    },
+    {
+      "zone_id": 245,
+      "pickups": 53
+    },
+    {
+      "zone_id": 246,
+      "pickups": 228400
+    },
+    {
+      "zone_id": 247,
+      "pickups": 5205
+    },
+    {
+      "zone_id": 248,
+      "pickups": 1317
+    },
+    {
+      "zone_id": 249,
+      "pickups": 257955
+    },
+    {
+      "zone_id": 250,
+      "pickups": 1091
+    },
+    {
+      "zone_id": 251,
+      "pickups": 53
+    },
+    {
+      "zone_id": 252,
+      "pickups": 556
+    },
+    {
+      "zone_id": 253,
+      "pickups": 168
+    },
+    {
+      "zone_id": 254,
+      "pickups": 1523
+    },
+    {
+      "zone_id": 255,
+      "pickups": 34459
+    },
+    {
+      "zone_id": 256,
+      "pickups": 24047
+    },
+    {
+      "zone_id": 257,
+      "pickups": 1663
+    },
+    {
+      "zone_id": 258,
+      "pickups": 1692
+    },
+    {
+      "zone_id": 259,
+      "pickups": 1139
+    },
+    {
+      "zone_id": 260,
+      "pickups": 7319
+    },
+    {
+      "zone_id": 261,
+      "pickups": 59455
+    },
+    {
+      "zone_id": 262,
+      "pickups": 170857
+    },
+    {
+      "zone_id": 263,
+      "pickups": 221605
+    },
+    {
+      "zone_id": 264,
+      "pickups": 13084
+    },
+    {
+      "zone_id": 265,
+      "pickups": 5793
+    }
+  ],
+  "boroughs": [
+    {
+      "borough": "Manhattan",
+      "pickups": 10101214,
+      "weekend_pickups": 2971282,
+      "weekday_pickups": 7129932,
+      "weekday_mean": 109691.26153846153,
+      "weekend_mean": 110047.48148148147,
+      "change": 0.003247477857614367,
+      "share": 0.8739187204460637
+    },
+    {
+      "borough": "Queens",
+      "pickups": 1025306,
+      "weekend_pickups": 306960,
+      "weekday_pickups": 718346,
+      "weekday_mean": 11051.476923076923,
+      "weekend_mean": 11368.888888888889,
+      "change": 0.028721225952086815,
+      "share": 0.08870558604002171
+    },
+    {
+      "borough": "Brooklyn",
+      "pickups": 371760,
+      "weekend_pickups": 171900,
+      "weekday_pickups": 199860,
+      "weekday_mean": 3074.769230769231,
+      "weekend_mean": 6366.666666666667,
+      "change": 1.0706160979352215,
+      "share": 0.03216326508012093
+    },
+    {
+      "borough": "Bronx",
+      "pickups": 58868,
+      "weekend_pickups": 22778,
+      "weekday_pickups": 36090,
+      "weekday_mean": 555.2307692307693,
+      "weekend_mean": 843.6296296296297,
+      "change": 0.5194216105825968,
+      "share": 0.0050930360682605955
+    },
+    {
+      "borough": "Staten Island",
+      "pickups": 1380,
+      "weekend_pickups": 492,
+      "weekday_pickups": 888,
+      "weekday_mean": 13.661538461538461,
+      "weekend_mean": 18.22222222222222,
+      "change": 0.3338338338338338,
+      "share": 0.00011939236553305058
+    }
+  ],
+  "total": 11578807,
+  "city": 11558528,
+  "excluded": 20279,
+  "mapped_share": 0.9982486105865657,
+  "bounds": [
+    -74.255591,
+    -73.700009,
+    40.496115,
+    40.915533
+  ],
+  "vertices": 97960,
+  "rings": 353
+}

@@ -1,0 +1,607 @@
+{
+  "schemaVersion": "presentation-finalization.v1",
+  "finalSha256": "1d747828dd76fb48df2cd1322959345c2669d62bbbce353ac94329e9a6c040bb",
+  "byteCount": 1079823,
+  "packageIntegrity": {
+    "chart_count": 8,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 10,
+    "relationship_part_count": 43,
+    "slide_count": 10,
+    "status": "pass",
+    "exitCode": 0,
+    "findingCount": 0,
+    "warnings": []
+  },
+  "presentationLayout": {
+    "finding_count": 0,
+    "findings": [],
+    "font_policy": {
+      "chart_workbook_text_uses": {
+        "ppt/embeddings/chart-data-snapshot-001.xlsx": 9,
+        "ppt/embeddings/chart-data-snapshot-002.xlsx": 13,
+        "ppt/embeddings/chart-data-snapshot-003.xlsx": 19,
+        "ppt/embeddings/chart-data-snapshot-004.xlsx": 13,
+        "ppt/embeddings/chart-data-snapshot-005.xlsx": 9,
+        "ppt/embeddings/chart-data-snapshot-006.xlsx": 9,
+        "ppt/embeddings/chart-data-snapshot-007.xlsx": 21,
+        "ppt/embeddings/chart-data-snapshot-008.xlsx": 101
+      },
+      "checked_text_script_count": 367,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "DM Serif Display",
+        "Source Serif Pro",
+        "Source Serif Pro Bold"
+      ],
+      "observed_font_use_counts": {
+        "DM Serif Display": 12,
+        "Source Serif Pro": 299,
+        "Source Serif Pro Bold": 56
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "DM Serif Display",
+        "Source Serif Pro",
+        "Source Serif Pro Bold"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    },
+    "semantic_headings_checked_by_slide": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 3,
+      "5": 2,
+      "6": 4,
+      "7": 2,
+      "8": 4,
+      "9": 2,
+      "10": 3
+    },
+    "slide_count": 10,
+    "slide_size_in": [
+      20,
+      11.25
+    ],
+    "speaker_notes_slides_checked": 10,
+    "subtitle_rules": {
+      "checked_slides": 10,
+      "matched_rules": [],
+      "passed": true,
+      "performed": true,
+      "template_sha256": null
+    },
+    "warning_count": 0,
+    "warnings": [],
+    "exitCode": 0,
+    "findingCount": 0,
+    "fontPolicy": {
+      "chart_workbook_text_uses": {
+        "ppt/embeddings/chart-data-snapshot-001.xlsx": 9,
+        "ppt/embeddings/chart-data-snapshot-002.xlsx": 13,
+        "ppt/embeddings/chart-data-snapshot-003.xlsx": 19,
+        "ppt/embeddings/chart-data-snapshot-004.xlsx": 13,
+        "ppt/embeddings/chart-data-snapshot-005.xlsx": 9,
+        "ppt/embeddings/chart-data-snapshot-006.xlsx": 9,
+        "ppt/embeddings/chart-data-snapshot-007.xlsx": 21,
+        "ppt/embeddings/chart-data-snapshot-008.xlsx": 101
+      },
+      "checked_text_script_count": 367,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "DM Serif Display",
+        "Source Serif Pro",
+        "Source Serif Pro Bold"
+      ],
+      "observed_font_use_counts": {
+        "DM Serif Display": 12,
+        "Source Serif Pro": 299,
+        "Source Serif Pro Bold": 56
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "DM Serif Display",
+        "Source Serif Pro",
+        "Source Serif Pro Bold"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    }
+  },
+  "coverOmissionRequestSha256": "9f59b056844f9ba99d3b2cbcce62aa1a55b1d919568b01ceaa8c214552f7adae",
+  "fontSelection": {
+    "basis": "reference",
+    "approvedFamilies": [
+      "Source Serif Pro",
+      "Source Serif Pro Bold",
+      "DM Serif Display",
+      "DM Serif Display Italics"
+    ],
+    "scriptFonts": {},
+    "userRequestQuoteSha256": null,
+    "referenceSha256": "33e6b47496718e26f0caa08a36acc5165c76f0e6fe211f9da20ddbeeae9def90",
+    "referenceFontsVerifiedInEncodedText": true,
+    "chart_workbook_text_uses": {
+      "ppt/embeddings/chart-data-snapshot-001.xlsx": 9,
+      "ppt/embeddings/chart-data-snapshot-002.xlsx": 13,
+      "ppt/embeddings/chart-data-snapshot-003.xlsx": 19,
+      "ppt/embeddings/chart-data-snapshot-004.xlsx": 13,
+      "ppt/embeddings/chart-data-snapshot-005.xlsx": 9,
+      "ppt/embeddings/chart-data-snapshot-006.xlsx": 9,
+      "ppt/embeddings/chart-data-snapshot-007.xlsx": 21,
+      "ppt/embeddings/chart-data-snapshot-008.xlsx": 101
+    },
+    "checked_text_script_count": 367,
+    "native_font_rendering_verified": false,
+    "observed_font_families": [
+      "DM Serif Display",
+      "Source Serif Pro",
+      "Source Serif Pro Bold"
+    ],
+    "observed_font_use_counts": {
+      "DM Serif Display": 12,
+      "Source Serif Pro": 299,
+      "Source Serif Pro Bold": 56
+    },
+    "passed": true,
+    "performed": true,
+    "primary_font_families": [
+      "DM Serif Display",
+      "Source Serif Pro",
+      "Source Serif Pro Bold"
+    ],
+    "size_grid": {
+      "increment_pt": 0.5,
+      "nonconforming_uses": 0,
+      "passed": true,
+      "preserved_source_uses": 0
+    }
+  },
+  "firstPartyImport": {
+    "performed": true,
+    "passed": true,
+    "slideCount": 10,
+    "sha256": "1d747828dd76fb48df2cd1322959345c2669d62bbbce353ac94329e9a6c040bb",
+    "runtimeNodeModules": "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules",
+    "nodeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe"
+  },
+  "nativeTableArithmetic": {
+    "performed": true,
+    "checked_column_count": 0,
+    "checks": [],
+    "claim_boundary": "Displayed-value arithmetic with rounding tolerance; not source-data verification.",
+    "eligible_table_count": 0,
+    "finding_count": 0,
+    "findings": [],
+    "native_table_count": 1,
+    "passed": true,
+    "schema_version": "presentation-native-table-arithmetic.v1",
+    "skipped_tables": [
+      {
+        "reason": "no_unambiguous_bottom_total",
+        "slide": 6,
+        "table": 1
+      }
+    ],
+    "slide_count": 10,
+    "warning_count": 0,
+    "warnings": []
+  },
+  "nativeChartTitles": {
+    "performed": true,
+    "checks": [
+      {
+        "chart": 1,
+        "slide": 2,
+        "status": "absent"
+      },
+      {
+        "chart": 1,
+        "slide": 4,
+        "status": "absent"
+      },
+      {
+        "chart": 1,
+        "slide": 5,
+        "status": "absent"
+      },
+      {
+        "chart": 1,
+        "slide": 6,
+        "status": "absent"
+      },
+      {
+        "chart": 1,
+        "slide": 8,
+        "status": "absent"
+      },
+      {
+        "chart": 2,
+        "slide": 8,
+        "status": "absent"
+      },
+      {
+        "chart": 1,
+        "slide": 9,
+        "status": "absent"
+      },
+      {
+        "chart": 1,
+        "slide": 10,
+        "status": "absent"
+      }
+    ],
+    "finding_count": 0,
+    "findings": [],
+    "native_chart_count": 8,
+    "native_powerpoint_verified": false,
+    "passed": true,
+    "presentation_sha256": "1d747828dd76fb48df2cd1322959345c2669d62bbbce353ac94329e9a6c040bb",
+    "review_items": [],
+    "schema_version": "presentation-native-chart-titles.v1",
+    "slide_count": 10,
+    "source_text_emitted": false,
+    "unresolved_linked_title_count": 0
+  },
+  "sourceDerivedPolicyFlags": [
+    "--expected-slide-size-emu",
+    "18288000,10287000",
+    "--validate-bullet-geometry",
+    "--cover-role",
+    "none",
+    "--require-native-table-slide",
+    "6",
+    "--expected-slide-count",
+    "10",
+    "--require-semantic-heading-punctuation",
+    "--approved-font-family",
+    "Source Serif Pro",
+    "--approved-font-family",
+    "Source Serif Pro Bold",
+    "--approved-font-family",
+    "DM Serif Display",
+    "--approved-font-family",
+    "DM Serif Display Italics",
+    "--check-subtitle-rules"
+  ],
+  "nativeChartValidation": {
+    "detectedOwnerSlides": [
+      2,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
+    "detectedChartCount": 8,
+    "targetApplication": "portable",
+    "sourceChartOwnersExplicitlyDeclared": true,
+    "validatorRan": true,
+    "passed": true
+  },
+  "nativeQuantitativeCharts": {
+    "report": {
+      "chart_contracts": [
+        "4:1:percent-distribution",
+        "9:1:percent-distribution"
+      ],
+      "claim_boundary": "OOXML/workbook structural validation only; source provenance and native PowerPoint opening remain separate checks.",
+      "expected_quantitative_chart_slides": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "failed_slide_count": 0,
+      "failed_slides": [],
+      "formal_human_reviewed": false,
+      "native_application_open_verified": false,
+      "package_sha256": "1d747828dd76fb48df2cd1322959345c2669d62bbbce353ac94329e9a6c040bb",
+      "passed": true,
+      "results": [
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 3,
+              "series_formula_count": 2,
+              "workbook_numeric_cell_count": 3
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 2,
+          "status": "passed"
+        },
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 5,
+              "series_formula_count": 2,
+              "verified_chart_contract": "percent-distribution",
+              "workbook_numeric_cell_count": 5
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 4,
+          "status": "passed"
+        },
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 8,
+              "series_formula_count": 2,
+              "workbook_numeric_cell_count": 8
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 5,
+          "status": "passed"
+        },
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 5,
+              "series_formula_count": 2,
+              "workbook_numeric_cell_count": 5
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 6,
+          "status": "passed"
+        },
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 3,
+              "series_formula_count": 2,
+              "workbook_numeric_cell_count": 3
+            },
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 3,
+              "series_formula_count": 2,
+              "workbook_numeric_cell_count": 3
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 2,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 8,
+          "status": "passed"
+        },
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 8,
+              "series_formula_count": 4,
+              "verified_chart_contract": "percent-distribution",
+              "workbook_numeric_cell_count": 8
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 9,
+          "status": "passed"
+        },
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "lineChart"
+              ],
+              "numeric_cache_point_count": 96,
+              "series_formula_count": 4,
+              "workbook_numeric_cell_count": 96
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 10,
+          "status": "passed"
+        }
+      ],
+      "schema_version": "owner-private.quantitative-chart-native-gate.v1",
+      "slide_count": 10,
+      "source_attachments_accessed": false,
+      "validated_slide_count": 7
+    },
+    "exitCode": 0,
+    "validatedSlideCount": 7,
+    "requiredOwnerSlides": [
+      2,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
+    "approvedSourceFigureExceptionSlides": []
+  },
+  "chartDataPackaging": {
+    "conversion": "chart_data_snapshot",
+    "converted_chart_count": 8,
+    "converted_charts": [
+      {
+        "chart_part": "ppt/slides/charts/chart1.xml",
+        "owner_slide": 2,
+        "point_count": 3,
+        "series_count": 1,
+        "source_note": "NYC Taxi Flow project notebook, historical EDA Sections 6.1-6.6, August-October 2026. Verified aggregates from supplied Parquet records; population and units are named in the series headers and slide Sources notes.",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-001.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart2.xml",
+        "owner_slide": 4,
+        "point_count": 5,
+        "series_count": 1,
+        "source_note": "NYC Taxi Flow project notebook, historical EDA Sections 6.1-6.6, August-October 2026. Verified aggregates from supplied Parquet records; population and units are named in the series headers and slide Sources notes.",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-002.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart3.xml",
+        "owner_slide": 5,
+        "point_count": 8,
+        "series_count": 1,
+        "source_note": "NYC Taxi Flow project notebook, historical EDA Sections 6.1-6.6, August-October 2026. Verified aggregates from supplied Parquet records; population and units are named in the series headers and slide Sources notes.",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-003.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart4.xml",
+        "owner_slide": 6,
+        "point_count": 5,
+        "series_count": 1,
+        "source_note": "NYC Taxi Flow project notebook, historical EDA Sections 6.1-6.6, August-October 2026. Verified aggregates from supplied Parquet records; population and units are named in the series headers and slide Sources notes.",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-004.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart5.xml",
+        "owner_slide": 8,
+        "point_count": 3,
+        "series_count": 1,
+        "source_note": "NYC Taxi Flow project notebook, historical EDA Sections 6.1-6.6, August-October 2026. Verified aggregates from supplied Parquet records; population and units are named in the series headers and slide Sources notes.",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-005.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart6.xml",
+        "owner_slide": 8,
+        "point_count": 3,
+        "series_count": 1,
+        "source_note": "NYC Taxi Flow project notebook, historical EDA Sections 6.1-6.6, August-October 2026. Verified aggregates from supplied Parquet records; population and units are named in the series headers and slide Sources notes.",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-006.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart7.xml",
+        "owner_slide": 9,
+        "point_count": 8,
+        "series_count": 2,
+        "source_note": "NYC Taxi Flow project notebook, historical EDA Sections 6.1-6.6, August-October 2026. Verified aggregates from supplied Parquet records; population and units are named in the series headers and slide Sources notes.",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-007.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart8.xml",
+        "owner_slide": 10,
+        "point_count": 48,
+        "series_count": 2,
+        "source_note": "NYC Taxi Flow project notebook, historical EDA Sections 6.1-6.6, August-October 2026. Verified aggregates from supplied Parquet records; population and units are named in the series headers and slide Sources notes.",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-008.xlsx"
+      }
+    ],
+    "detected_chart_owner_slides": [
+      2,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
+    "experimental": true,
+    "input_sha256": "917dfd8d5b1d2d95a9adb4966418086fd1a69a5828146f9d728db8f254630dab",
+    "new_formulas_describe_snapshot_only": true,
+    "output_bytes": 1079823,
+    "output_sha256": "1d747828dd76fb48df2cd1322959345c2669d62bbbce353ac94329e9a6c040bb",
+    "portable_chart_validation_passed": true,
+    "portable_validated_owner_slides": [
+      2,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
+    "preserved_existing_workbook_chart_count": 0,
+    "preserved_existing_workbook_charts": [],
+    "schema_version": "experimental.literal-chart-workbook-snapshot.v1",
+    "source_formula_required_slides": [],
+    "source_formulas_preserved": false,
+    "source_workbook_preserved": false,
+    "source_workbook_required_slides": []
+  }
+}

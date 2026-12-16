@@ -1,0 +1,40 @@
+{
+ const s=await template(8,'body',4);kicker(s,'05  ACTIVITY PATTERNS');heading(s,'Manhattan holds 87.4%','Share of pickups mapped to the five NYC boroughs');
+ const b=geo.bounds,cos=Math.cos(40.7*Math.PI/180),mapH=475,mapW=(b[1]-b[0])*cos/(b[3]-b[2])*mapH;
+ const left=190,top=475,scale=mapH/(b[3]-b[2]);
+ const project=xy=>({x:left+(xy[0]-b[0])*cos*scale,y:top+(b[3]-xy[1])*scale});
+ const counts=new Map(geo.zones.map(z=>[z.zone_id,z.pickups])),maximum=Math.max(...counts.values());
+ function blend(a,b,t){const aa=a.slice(1).match(/../g).map(x=>parseInt(x,16)),bb=b.slice(1).match(/../g).map(x=>parseInt(x,16));return '#'+aa.map((v,i)=>Math.round(v+(bb[i]-v)*t).toString(16).padStart(2,'0')).join('');}
+ function color(t){return t<.5?blend(C.bg,C.amber,t*2):blend(C.amber,C.burnt,(t-.5)*2);}
+ for(const f of boundaries.features){
+  if(!geo.boroughs.some(x=>x.borough===f.properties.borough))continue;
+  const polys=f.geometry.type==='MultiPolygon'?f.geometry.coordinates:[f.geometry.coordinates];
+  const all=polys.flatMap(poly=>poly.flatMap(ring=>ring.map(project)));
+  const xmin=Math.min(...all.map(q=>q.x)),xmax=Math.max(...all.map(q=>q.x)),ymin=Math.min(...all.map(q=>q.y)),ymax=Math.max(...all.map(q=>q.y));
+  const width=Math.max(.01,xmax-xmin),height=Math.max(.01,ymax-ymin);let commands=[];
+  for(const poly of polys)for(const ring of poly){
+   ring.forEach((pt,i)=>{const v=project(pt);commands.push(i===0?{moveTo:{x:v.x-xmin,y:v.y-ymin}}:{lineTo:{x:v.x-xmin,y:v.y-ymin}})});commands.push({close:{}});
+  }
+  const count=counts.get(f.properties.LocationID)||0;
+  s.shapes.add({geometry:'custom',name:`Zone ${f.properties.LocationID}: ${f.properties.zone}, ${count} pickups`,position:{left:xmin,top:ymin,width,height},customPaths:[{width,height,commands}],fill:count?color(Math.log(count)/Math.log(maximum)):'#D8D3C9',line:{fill:C.bg,width:.45}});
+ }
+ for(const [name,x,y] of [['Manhattan',-73.98,40.79],['Bronx',-73.87,40.87],['Queens',-73.79,40.73],['Brooklyn',-73.96,40.63],['Staten Island',-74.15,40.57]]){
+  const pt=project([x,y]);const w=name==='Staten Island'?165:140;
+  rect(s,'Map label background',pt.x-w/2-3,pt.y-15,w+6,32,C.bg);
+  text(s,'Borough label',name,pt.x-w/2,pt.y-15,w,36,17,BODY,false,C.ink,'center');
+ }
+ text(s,'Panel heading','Pickups per zone',108,474,400,40,20,BODY);
+ const lx=790,ly=565,lh=285;
+ for(let i=0;i<100;i++)rect(s,'Log scale color legend',lx,ly+i*lh/100,22,lh/100+1,color(1-i/99));
+ for(const count of [1,10,100,1000,10000,100000,maximum]){
+  const y=ly+lh*(1-Math.log(count)/Math.log(maximum));
+  const label=count===maximum?'504k':count>=1000?`${count/1000}k`:String(count);
+  text(s,'Log scale tick',label,lx+33,y-12,100,32,16);
+ }
+ text(s,'Legend unit','Log scale',772,884,150,34,17);
+ rect(s,'No recorded pickups legend',772,923,18,18,'#D8D3C9');text(s,'Zero legend','Zero pickups',802,916,180,32,15);
+ const bs=[...geo.boroughs].reverse();
+ chart(s,'bar',{position:{left:965,top:505,width:845,height:380},categories:bs.map(x=>x.borough),series:[{name:'Share of NYC-mapped pickups',values:bs.map(x=>x.share),valuesFormatCode:'0.00%',fill:C.amber,points:[{idx:4,fill:C.burnt}]}],barOptions:{direction:'bar',grouping:'clustered',gapWidth:90},hasLegend:false,xAxis:{...axis,majorGridlines:null,textStyle:{fontSize:'19pt',typeface:BODY,fill:C.ink}},yAxis:{...axis,min:0,max:1,majorUnit:.25,numberFormatCode:'0%'},dataLabels:{...lbl('0.00%'),textStyle:{fontSize:'19pt',typeface:BODY,fill:C.ink}}});
+ text(s,'Mapped population','11,558,528 NYC-mapped pickups',1000,906,800,40,20);
+ footer(s,'Source: Project EDA 6.3a, Aug–Oct 2026. NYC TLC boundaries. Coverage: 99.82% of valid pickups; 20,279 outside/unknown records excluded. Colors show volume per zone.');
+}
