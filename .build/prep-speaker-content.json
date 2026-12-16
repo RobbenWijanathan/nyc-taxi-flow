@@ -1,0 +1,112 @@
+[
+  {
+    "slide": 11,
+    "title": "Activity Patterns",
+    "seconds": 30,
+    "memory": "Start with the city's rhythm",
+    "visual": "Let the section title settle, then gesture to the 11.58 million record count. There is no chart to decode yet.",
+    "script": [
+      "Before we look at individual rides, let's look at the city's rhythm. Across these three months, we have about 11.58 million pickup records with usable pickup times. That's a lot of activity to explore. One thing to keep straight: these are records, not unique people.",
+      "The first question is simple: when and where do these pickups happen?"
+    ],
+    "transition": "Let's start by zooming out to a typical day in each month.",
+    "boundary": "Period: August 1 to October 31, 2026. Counts describe supplied records, with possible duplicates and incomplete reporting."
+  },
+  {
+    "slide": 12,
+    "title": "October picks up",
+    "seconds": 45,
+    "memory": "Compare typical days, not month lengths",
+    "visual": "Trace the bars from August to October. Pause on the +30.9% annotation. Explain the per-day denominator before discussing growth.",
+    "script": [
+      "Think of each bar as an average day in that month. We use daily averages so September doesn't get penalized for having one less day.",
+      "By October, the files contain roughly 33,000 more pickup records per day than in August. That's the increase on the right.",
+      "The careful word is recorded activity. More riders could be part of the story, but taxi supply or reporting could also change the count. This chart tells us that activity rose in these files; it doesn't settle why."
+    ],
+    "transition": "A monthly average hides the clock. Let's open up the week.",
+    "boundary": "The +30.9% compares unrounded October and August daily means. It is not a year-over-year growth rate or proof of seasonal demand."
+  },
+  {
+    "slide": 13,
+    "title": "Thursday, 6 p.m.",
+    "seconds": 50,
+    "memory": "Each square is a typical one-hour slot",
+    "visual": "Explain rows, columns and darker colors first. Follow the evening band, then point to the outlined Thursday 18:00 cell. The hour is 18:00-18:59 in New York.",
+    "script": [
+      "Each row is a weekday, each column is an hour, and darker means more pickups. Read across a row to watch that day's rhythm change.",
+      "The outlined square is the peak: Thursday, from six to seven in the evening, averaging about ten and a half thousand pickups. We divide by the number of dates for each weekday, so a day doesn't win just because it appears more often in the calendar.",
+      "The timing is clear. Explaining it would take more information about the trips and the city."
+    ],
+    "transition": "So that's the clock. Where are those pickups concentrated?",
+    "boundary": "This is an average across 13 Thursdays, not one exceptionally busy Thursday. The citywide pickup population differs from the later duration subset."
+  },
+  {
+    "slide": 14,
+    "title": "Eight zones, 27.7%",
+    "seconds": 45,
+    "memory": "A quarter of records in eight zones",
+    "visual": "Start at the longest bar, Upper East Side South. Compare JFK and Midtown Center, then connect the ranked bars to the combined 27.7% share in the title.",
+    "script": [
+      "The longest bar belongs to Upper East Side South, with just over half a million pickups. JFK comes next, slightly ahead of Midtown Center.",
+      "Together, these eight zones account for a little over a quarter of all valid pickup records. That's a useful concentration to investigate.",
+      "But a big bar doesn't automatically mean a crowded square mile, or the best place for a driver to wait. Zones have different sizes, and this chart doesn't measure taxi queues or passengers who couldn't get a ride."
+    ],
+    "transition": "We've seen where the pickups happen. Now let's look at how the rides themselves differ.",
+    "boundary": "The ranking considers zone IDs 1-263. The 27.7% denominator includes all valid pickup records, including those outside that ranking."
+  },
+  {
+    "slide": 15,
+    "title": "Trip Insights & EDAs",
+    "seconds": 30,
+    "memory": "Explain the change of population",
+    "visual": "Point briefly to the 10.88 million accepted paid-trip count. Make the change from pickup records to accepted trips explicit.",
+    "script": [
+      "For the next comparisons, we're using about 10.88 million accepted paid trips. These records pass the project's checks for plausible times, distances and charges.",
+      "That gives us a more suitable population for comparing ride length, ride time and recorded payments. EDA simply means exploring the data to see what patterns are actually there."
+    ],
+    "transition": "Let's begin with a familiar kind of ride: leaving the airport.",
+    "boundary": "Accepted paid trip is the project's positive-charge plausibility label. It does not independently verify payment settlement or count unique passengers."
+  },
+  {
+    "slide": 16,
+    "title": "Airport rides go farther",
+    "seconds": 50,
+    "memory": "Compare the trip mix before explaining the price",
+    "visual": "Use the same color across both panels: JFK, LaGuardia, then other pickup zones. Highlight 17.0 versus 1.9 miles on the left and $88.46 versus $23.72 on the right.",
+    "script": [
+      "Read these panels together. A typical JFK pickup covers much more distance than a pickup outside JFK and LaGuardia. LaGuardia sits between the two groups.",
+      "The recorded charges follow the same ordering. But we can't read the gap as an airport surcharge: we're comparing different routes and distances.",
+      "These amounts are recorded passenger charges, including fees and recorded tips. They're not a driver's take-home pay. An airport ride can produce a larger payment while also taking more time and incurring more costs."
+    ],
+    "transition": "Let's widen that comparison: how much of all recorded charges comes from the longer rides?",
+    "boundary": "Groups use pickup location only: JFK zone 132, LaGuardia zone 138, and everything else. A median is a middle value, not an average or a fixed fare quote."
+  },
+  {
+    "slide": 17,
+    "title": "Long rides, bigger share",
+    "seconds": 50,
+    "memory": "Two bars, two denominators",
+    "visual": "Identify amber as trip share and burnt orange as charge share. Compare the two bars at 10+ miles, then briefly sweep back to the shorter distance bands.",
+    "script": [
+      "The two colors answer different questions: how many trips fall in a distance band, and how much recorded money comes from that band.",
+      "Look at the pair on the far right. Trips of ten miles or more account for about eight percent of rides, but just over twenty-one percent of recorded charges. So a relatively small group of long rides contributes a much larger share of payments.",
+      "That says something about trip mix. Whether those rides are more profitable is a different calculation, and we don't have the costs to make it."
+    ],
+    "transition": "Distance matters. But even within a narrow distance band, the ride can feel very different depending on when it starts.",
+    "boundary": "Both share series cover all 10,881,476 accepted trips. Rounded charge shares add to 100.1%; their unrounded values sum to 100%."
+  },
+  {
+    "slide": 18,
+    "title": "Same miles, more minutes",
+    "seconds": 55,
+    "memory": "Similar distance still leaves different routes",
+    "visual": "Identify the weekday and weekend median lines. Trace the weekday line from 04:00 to 11:00, then connect those hours to the two duration callouts.",
+    "script": [
+      "Here we keep the distance between two and three miles. Even within that band, the weekday median is nearly twice as long at eleven in the morning as at four in the morning.",
+      "So when someone says, 'It's only a couple of miles,' there's still a fairly important follow-up: what time are we leaving?",
+      "These are different trips, not the same route repeated under controlled conditions. Routes and traffic conditions can differ. We can describe the pattern, but this chart alone can't tell us how much of the difference the clock causes."
+    ],
+    "transition": "The useful takeaway is that pickup volume and ride time describe different parts of the story. These records help us see both, while keeping the explanations open to further testing.",
+    "boundary": "Subset: accepted trips with 2 <= distance <= 3 miles. Weekdays are Monday-Friday; weekends are Saturday-Sunday. The final slide shows medians, not confidence intervals."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "slide": 11,
+    "title": "Pola Aktivitas",
+    "seconds": 30,
+    "memory": "Mulai dari ritme kota",
+    "visual": "Tunjukkan angka 11,58 juta catatan penjemputan.",
+    "script": [
+      "Sebelum membahas perjalanan satu per satu, mari kita lihat ritme kota. Selama tiga bulan ini, ada sekitar 11,58 juta catatan dengan waktu penjemputan yang valid. Ini jumlah catatan, bukan jumlah orang yang berbeda.",
+      "Pertanyaan pertama kita sederhana: kapan dan di mana penjemputan terjadi?"
+    ],
+    "transition": "Kita mulai dari gambaran besarnya: seperti apa rata-rata aktivitas harian setiap bulan?",
+    "boundary": "Periode analisis adalah 1 Agustus sampai 31 Oktober 2026. Data dapat mengandung duplikasi dan pelaporan yang belum lengkap."
+  },
+  {
+    "slide": 12,
+    "title": "Aktivitas meningkat pada Oktober",
+    "seconds": 45,
+    "memory": "Bandingkan rata-rata harian",
+    "visual": "Ikuti batang dari Agustus hingga Oktober, lalu tunjuk angka kenaikan 30,9%.",
+    "script": [
+      "Bayangkan setiap batang sebagai satu hari rata-rata pada bulan tersebut. Kita memakai rata-rata harian supaya September tidak terlihat lebih kecil hanya karena jumlah harinya lebih sedikit.",
+      "Pada Oktober, data mencatat sekitar 33 ribu penjemputan lebih banyak per hari dibandingkan Agustus.",
+      "Istilah yang perlu kita jaga adalah aktivitas yang tercatat. Jumlah penumpang bisa saja meningkat, tetapi ketersediaan taksi atau kelengkapan pelaporan juga bisa berubah. Grafik ini belum menjelaskan penyebab kenaikannya."
+    ],
+    "transition": "Rata-rata bulanan masih menyembunyikan perubahan sepanjang hari. Sekarang kita lihat pola dalam seminggu.",
+    "boundary": "Kenaikan 30,9% membandingkan rata-rata harian Oktober dan Agustus sebelum pembulatan, bukan dengan tahun sebelumnya."
+  },
+  {
+    "slide": 13,
+    "title": "Kamis, pukul 18.00",
+    "seconds": 50,
+    "memory": "Setiap kotak mewakili satu jam",
+    "visual": "Jelaskan baris sebagai hari, kolom sebagai jam, dan warna gelap sebagai aktivitas yang lebih tinggi. Tunjuk kotak Kamis pukul 18.00.",
+    "script": [
+      "Setiap baris mewakili hari, setiap kolom mewakili jam, dan semakin gelap warnanya, semakin banyak penjemputan yang tercatat. Ikuti satu baris untuk melihat perubahan sepanjang hari.",
+      "Kotak yang diberi garis menunjukkan puncaknya: Kamis, antara pukul enam dan tujuh malam, dengan rata-rata sekitar sepuluh setengah ribu penjemputan. Jumlahnya dibagi dengan banyaknya tanggal untuk masing-masing hari, supaya hari yang muncul lebih sering dalam kalender tidak otomatis terlihat lebih ramai.",
+      "Waktu puncaknya terlihat jelas. Untuk menjelaskan alasannya, kita masih membutuhkan informasi lain."
+    ],
+    "transition": "Itu pola waktunya. Sekarang, di mana saja penjemputan paling terkonsentrasi?",
+    "boundary": "Angka tersebut adalah rata-rata dari 13 hari Kamis. Jam menggunakan waktu lokal New York."
+  },
+  {
+    "slide": 14,
+    "title": "Delapan zona, 27,7%",
+    "seconds": 45,
+    "memory": "Seperempat catatan berada di delapan zona",
+    "visual": "Mulai dari batang Upper East Side South. Bandingkan JFK dengan Midtown Center, lalu hubungkan kedelapan batang dengan angka 27,7%.",
+    "script": [
+      "Batang terpanjang adalah Upper East Side South, dengan sedikit di atas setengah juta penjemputan. Di urutan berikutnya ada JFK, sedikit di atas Midtown Center.",
+      "Jika digabungkan, delapan zona ini menyumbang lebih dari seperempat seluruh catatan penjemputan yang valid. Aktivitas yang tercatat cukup terkonsentrasi di sejumlah lokasi.",
+      "Tetapi batang yang panjang belum tentu berarti zona itu paling padat per kilometer persegi, atau tempat terbaik bagi pengemudi untuk menunggu. Luas zona berbeda, dan grafik ini tidak mengukur antrean taksi maupun calon penumpang yang tidak mendapat taksi."
+    ],
+    "transition": "Setelah melihat lokasi penjemputan, kita beralih ke karakter perjalanannya.",
+    "boundary": "Peringkat menggunakan zona bernomor 1-263. Penyebut 27,7% mencakup seluruh penjemputan valid, termasuk di luar zona yang diperingkat."
+  },
+  {
+    "slide": 15,
+    "title": "Wawasan dan eksplorasi perjalanan",
+    "seconds": 30,
+    "memory": "Jelaskan perubahan kelompok data",
+    "visual": "Tunjuk jumlah 10,88 juta perjalanan yang diterima, lalu jelaskan perubahan kelompok data.",
+    "script": [
+      "Untuk perbandingan berikutnya, kita memakai sekitar 10,88 juta perjalanan berbayar yang lolos pemeriksaan proyek. Catatan ini melewati batas kewajaran untuk waktu, jarak, kecepatan, dan biaya.",
+      "Kelompok ini lebih sesuai untuk membandingkan panjang perjalanan, durasi, dan biaya yang tercatat. EDA berarti eksplorasi data untuk menemukan pola yang terlihat."
+    ],
+    "transition": "Kita mulai dengan perjalanan yang cukup akrab: berangkat dari bandara.",
+    "boundary": "Perjalanan berbayar yang diterima adalah label proyek untuk catatan yang lolos pemeriksaan biaya positif; pembayaran tidak diverifikasi secara terpisah."
+  },
+  {
+    "slide": 16,
+    "title": "Perjalanan dari bandara lebih jauh",
+    "seconds": 50,
+    "memory": "Lihat jenis perjalanan sebelum membahas harga",
+    "visual": "Ikuti warna yang sama pada kedua grafik: JFK, LaGuardia, dan zona lain. Bandingkan jarak dan biaya mediannya.",
+    "script": [
+      "Mari baca kedua grafik ini bersama-sama. Penjemputan dari JFK memiliki jarak median yang jauh lebih panjang dibandingkan penjemputan di luar JFK dan LaGuardia. LaGuardia berada di antara keduanya.",
+      "Biaya yang tercatat menunjukkan urutan yang sama. Tetapi selisih ini tidak bisa langsung disebut sebagai biaya tambahan bandara, karena rute dan jarak yang dibandingkan berbeda.",
+      "Nilai ini adalah biaya penumpang yang tercatat, termasuk biaya tambahan dan tip yang tercatat. Ini bukan pendapatan bersih pengemudi. Pembayaran lebih besar juga bisa disertai waktu dan biaya perjalanan yang lebih besar."
+    ],
+    "transition": "Sekarang kita perluas pertanyaannya: berapa bagian seluruh biaya yang berasal dari perjalanan jarak jauh?",
+    "boundary": "Kelompok ditentukan oleh zona penjemputan: JFK 132, LaGuardia 138, dan zona lainnya. Median adalah nilai tengah, bukan rata-rata atau tarif pasti."
+  },
+  {
+    "slide": 17,
+    "title": "Perjalanan jauh, bagian biaya lebih besar",
+    "seconds": 50,
+    "memory": "Dua batang, dua penyebut",
+    "visual": "Jelaskan jingga terang sebagai persentase perjalanan dan jingga tua sebagai persentase biaya. Bandingkan kedua batang untuk jarak 10 mil atau lebih.",
+    "script": [
+      "Dua warna ini menjawab dua pertanyaan: berapa bagian perjalanan yang masuk ke suatu kelompok jarak, dan berapa bagian biaya tercatat yang berasal dari kelompok itu.",
+      "Lihat pasangan batang paling kanan. Perjalanan sejauh sepuluh mil atau lebih hanya sekitar delapan persen dari seluruh perjalanan, tetapi menyumbang lebih dari dua puluh satu persen biaya yang tercatat.",
+      "Temuan ini menjelaskan komposisi perjalanan. Apakah perjalanan tersebut lebih menguntungkan adalah pertanyaan lain, dan kita tidak memiliki data biaya yang cukup untuk menjawabnya."
+    ],
+    "transition": "Jarak memang penting. Tetapi bahkan pada jarak yang mirip, durasi perjalanan bisa berbeda tergantung waktu penjemputannya.",
+    "boundary": "Kedua seri mencakup 10.881.476 perjalanan yang diterima. Persentase biaya yang dibulatkan berjumlah 100,1%; nilai sebelum pembulatan berjumlah 100%."
+  },
+  {
+    "slide": 18,
+    "title": "Jarak mirip, durasi berbeda",
+    "seconds": 55,
+    "memory": "Jarak mirip masih bisa memiliki rute berbeda",
+    "visual": "Bedakan garis hari kerja dan akhir pekan. Ikuti garis hari kerja dari pukul 04.00 ke 11.00, lalu tunjuk kedua angka durasi.",
+    "script": [
+      "Di sini kita membatasi jarak antara dua sampai tiga mil. Bahkan dalam rentang ini, median durasi pada hari kerja hampir dua kali lebih lama pada pukul sebelas pagi dibandingkan pukul empat pagi.",
+      "Jadi, ketika seseorang berkata, 'Cuma beberapa mil, kok,' masih ada satu pertanyaan penting: berangkat jam berapa?",
+      "Ini adalah perjalanan yang berbeda, bukan rute yang sama dan diuji dalam kondisi terkendali. Rute dan kondisi lalu lintas bisa berbeda. Kita bisa menjelaskan polanya, tetapi grafik ini belum bisa memastikan seberapa besar pengaruh waktu itu sendiri."
+    ],
+    "transition": "Pelajaran utamanya: banyaknya penjemputan dan lamanya perjalanan menjawab dua pertanyaan yang berbeda. Data ini membantu kita melihat keduanya dan menyiapkan pertanyaan untuk analisis berikutnya.",
+    "boundary": "Kelompok ini mencakup perjalanan yang diterima dengan jarak 2 sampai 3 mil, termasuk kedua batasnya. Hari kerja Senin-Jumat; akhir pekan Sabtu-Minggu. Grafik menampilkan median, bukan interval kepercayaan."
+  }
+]

@@ -36,9 +36,11 @@ Upper East Side South led observed pickups with **504,013**. Accepted trips aver
 
 ## Presentation figures
 
-Seven 220 dpi PNGs are saved in [reports/figures](reports/figures). Each notebook analysis includes a question, Spark calculation, interpretation, period, and population. The first six figures describe historical August–October records after replay; the last evaluates October forecasts.
+Nine 220 dpi PNGs are saved in [reports/figures](reports/figures). Each notebook analysis includes a question, Spark calculation, interpretation, period, and population. Eight figures describe historical August–October records after replay; one evaluates October forecasts. The geographic analyses use the supplied local `dataset/taxi_zones.geojson` and the borough lookup.
 
 Mean daily pickups rose **30.9%** from August to October. Thursday at **18:00** was the busiest average weekday-hour. Trips of 10+ miles accounted for **8.0% of accepted trips** and **21.3% of recorded charges**.
+
+Manhattan accounted for **87.4% of NYC-mapped pickups**. Brooklyn's mean daily pickups were **107.1% higher on weekends** than weekdays, while Manhattan changed by **+0.3%**. These comparisons use observed records and adjust for the number of dates.
 
 | Figure | Question |
 | --- | --- |
@@ -49,11 +51,13 @@ Mean daily pickups rose **30.9%** from August to October. Thursday at **18:00** 
 | [Distance and charges](reports/figures/05_distance_charge_shares.png) | How much do long trips contribute to charges? |
 | [Duration by hour](reports/figures/06_duration_by_hour.png) | How does duration vary for similar-distance trips? |
 | [Forecast diagnostics](reports/figures/07_forecast_diagnostics.png) | When does the model miss observed activity? |
+| [NYC pickup map](reports/figures/08_nyc_pickup_map.png) | How are pickups distributed across zones and boroughs? |
+| [Borough weekend shift](reports/figures/09_borough_weekend_shift.png) | Which boroughs gain or lose weekend activity per date? |
 
 ## Outputs and limits
 
 `OUTPUT_DIR` stores replay files, checkpoints, records, settings, and the model. `FIGURE_DIR` stores slide figures alongside the uploaded project. Keep outputs to resume unchanged ingestion; use a fresh folder after input or ETL changes. Export outputs before removing the container.
 
-The expanded notebook completed all **15 code cells** in the existing container using its saved stream checkpoint. Row totals and model scores matched the earlier run; all seven figures were visually checked.
+All **17 code cells** completed in the existing container using its saved stream checkpoint. Original cleaning totals and model scores were preserved. Geographic charts cover the five NYC boroughs and report excluded pickup records separately. Map colors show counts on a log scale; they do not measure pickup density or unmet demand.
 
 Duplicate trips can remain. Three months, five zones, and one holdout limit generalization. Pickup counts describe observed activity. See the [dataset notes](dataset/README.md).

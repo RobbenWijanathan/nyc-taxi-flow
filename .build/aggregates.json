@@ -1,0 +1,1906 @@
+{
+  "counts": {
+    "pickups": 11578807,
+    "accepted": 10881476
+  },
+  "monthly": [
+    {
+      "month": "2026-08",
+      "pickups": 3336703,
+      "mean_daily": 107635.58064516129
+    },
+    {
+      "month": "2026-09",
+      "pickups": 3876026,
+      "mean_daily": 129200.86666666667
+    },
+    {
+      "month": "2026-10",
+      "pickups": 4366078,
+      "mean_daily": 140841.2258064516
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-08-01",
+      "pickups": 125269
+    },
+    {
+      "date": "2026-08-02",
+      "pickups": 105305
+    },
+    {
+      "date": "2026-08-03",
+      "pickups": 100191
+    },
+    {
+      "date": "2026-08-04",
+      "pickups": 111461
+    },
+    {
+      "date": "2026-08-05",
+      "pickups": 120084
+    },
+    {
+      "date": "2026-08-06",
+      "pickups": 125654
+    },
+    {
+      "date": "2026-08-07",
+      "pickups": 128536
+    },
+    {
+      "date": "2026-08-08",
+      "pickups": 120901
+    },
+    {
+      "date": "2026-08-09",
+      "pickups": 107546
+    },
+    {
+      "date": "2026-08-10",
+      "pickups": 95884
+    },
+    {
+      "date": "2026-08-11",
+      "pickups": 104430
+    },
+    {
+      "date": "2026-08-12",
+      "pickups": 111007
+    },
+    {
+      "date": "2026-08-13",
+      "pickups": 111544
+    },
+    {
+      "date": "2026-08-14",
+      "pickups": 106289
+    },
+    {
+      "date": "2026-08-15",
+      "pickups": 112915
+    },
+    {
+      "date": "2026-08-16",
+      "pickups": 101096
+    },
+    {
+      "date": "2026-08-17",
+      "pickups": 89797
+    },
+    {
+      "date": "2026-08-18",
+      "pickups": 103327
+    },
+    {
+      "date": "2026-08-19",
+      "pickups": 105154
+    },
+    {
+      "date": "2026-08-20",
+      "pickups": 136612
+    },
+    {
+      "date": "2026-08-21",
+      "pickups": 101005
+    },
+    {
+      "date": "2026-08-22",
+      "pickups": 105429
+    },
+    {
+      "date": "2026-08-23",
+      "pickups": 92991
+    },
+    {
+      "date": "2026-08-24",
+      "pickups": 82947
+    },
+    {
+      "date": "2026-08-25",
+      "pickups": 94335
+    },
+    {
+      "date": "2026-08-26",
+      "pickups": 99947
+    },
+    {
+      "date": "2026-08-27",
+      "pickups": 110989
+    },
+    {
+      "date": "2026-08-28",
+      "pickups": 107208
+    },
+    {
+      "date": "2026-08-29",
+      "pickups": 119709
+    },
+    {
+      "date": "2026-08-30",
+      "pickups": 105706
+    },
+    {
+      "date": "2026-08-31",
+      "pickups": 93435
+    },
+    {
+      "date": "2026-09-01",
+      "pickups": 114063
+    },
+    {
+      "date": "2026-09-02",
+      "pickups": 112848
+    },
+    {
+      "date": "2026-09-03",
+      "pickups": 114812
+    },
+    {
+      "date": "2026-09-04",
+      "pickups": 110272
+    },
+    {
+      "date": "2026-09-05",
+      "pickups": 107937
+    },
+    {
+      "date": "2026-09-06",
+      "pickups": 104382
+    },
+    {
+      "date": "2026-09-07",
+      "pickups": 96060
+    },
+    {
+      "date": "2026-09-08",
+      "pickups": 119489
+    },
+    {
+      "date": "2026-09-09",
+      "pickups": 138842
+    },
+    {
+      "date": "2026-09-10",
+      "pickups": 151264
+    },
+    {
+      "date": "2026-09-11",
+      "pickups": 143411
+    },
+    {
+      "date": "2026-09-12",
+      "pickups": 151080
+    },
+    {
+      "date": "2026-09-13",
+      "pickups": 128670
+    },
+    {
+      "date": "2026-09-14",
+      "pickups": 121997
+    },
+    {
+      "date": "2026-09-15",
+      "pickups": 134643
+    },
+    {
+      "date": "2026-09-16",
+      "pickups": 142598
+    },
+    {
+      "date": "2026-09-17",
+      "pickups": 155157
+    },
+    {
+      "date": "2026-09-18",
+      "pickups": 149863
+    },
+    {
+      "date": "2026-09-19",
+      "pickups": 154254
+    },
+    {
+      "date": "2026-09-20",
+      "pickups": 132999
+    },
+    {
+      "date": "2026-09-21",
+      "pickups": 106667
+    },
+    {
+      "date": "2026-09-22",
+      "pickups": 117822
+    },
+    {
+      "date": "2026-09-23",
+      "pickups": 129364
+    },
+    {
+      "date": "2026-09-24",
+      "pickups": 146021
+    },
+    {
+      "date": "2026-09-25",
+      "pickups": 152836
+    },
+    {
+      "date": "2026-09-26",
+      "pickups": 140084
+    },
+    {
+      "date": "2026-09-27",
+      "pickups": 122204
+    },
+    {
+      "date": "2026-09-28",
+      "pickups": 114434
+    },
+    {
+      "date": "2026-09-29",
+      "pickups": 127789
+    },
+    {
+      "date": "2026-09-30",
+      "pickups": 134164
+    },
+    {
+      "date": "2026-10-01",
+      "pickups": 145836
+    },
+    {
+      "date": "2026-10-02",
+      "pickups": 148763
+    },
+    {
+      "date": "2026-10-03",
+      "pickups": 153849
+    },
+    {
+      "date": "2026-10-04",
+      "pickups": 132465
+    },
+    {
+      "date": "2026-10-05",
+      "pickups": 113901
+    },
+    {
+      "date": "2026-10-06",
+      "pickups": 129626
+    },
+    {
+      "date": "2026-10-07",
+      "pickups": 135228
+    },
+    {
+      "date": "2026-10-08",
+      "pickups": 146074
+    },
+    {
+      "date": "2026-10-09",
+      "pickups": 142725
+    },
+    {
+      "date": "2026-10-10",
+      "pickups": 149568
+    },
+    {
+      "date": "2026-10-11",
+      "pickups": 140291
+    },
+    {
+      "date": "2026-10-12",
+      "pickups": 100435
+    },
+    {
+      "date": "2026-10-13",
+      "pickups": 126530
+    },
+    {
+      "date": "2026-10-14",
+      "pickups": 136842
+    },
+    {
+      "date": "2026-10-15",
+      "pickups": 149091
+    },
+    {
+      "date": "2026-10-16",
+      "pickups": 149735
+    },
+    {
+      "date": "2026-10-17",
+      "pickups": 161881
+    },
+    {
+      "date": "2026-10-18",
+      "pickups": 140264
+    },
+    {
+      "date": "2026-10-19",
+      "pickups": 119031
+    },
+    {
+      "date": "2026-10-20",
+      "pickups": 133107
+    },
+    {
+      "date": "2026-10-21",
+      "pickups": 143044
+    },
+    {
+      "date": "2026-10-22",
+      "pickups": 153596
+    },
+    {
+      "date": "2026-10-23",
+      "pickups": 152462
+    },
+    {
+      "date": "2026-10-24",
+      "pickups": 160389
+    },
+    {
+      "date": "2026-10-25",
+      "pickups": 134126
+    },
+    {
+      "date": "2026-10-26",
+      "pickups": 115199
+    },
+    {
+      "date": "2026-10-27",
+      "pickups": 132249
+    },
+    {
+      "date": "2026-10-28",
+      "pickups": 139651
+    },
+    {
+      "date": "2026-10-29",
+      "pickups": 151411
+    },
+    {
+      "date": "2026-10-30",
+      "pickups": 159961
+    },
+    {
+      "date": "2026-10-31",
+      "pickups": 168748
+    }
+  ],
+  "heat": [
+    {
+      "weekday": 0,
+      "hour": 0,
+      "pickups": 29555,
+      "mean_pickups": 2273.4615384615386
+    },
+    {
+      "weekday": 0,
+      "hour": 1,
+      "pickups": 15176,
+      "mean_pickups": 1167.3846153846155
+    },
+    {
+      "weekday": 0,
+      "hour": 2,
+      "pickups": 8581,
+      "mean_pickups": 660.0769230769231
+    },
+    {
+      "weekday": 0,
+      "hour": 3,
+      "pickups": 6489,
+      "mean_pickups": 499.15384615384613
+    },
+    {
+      "weekday": 0,
+      "hour": 4,
+      "pickups": 8836,
+      "mean_pickups": 679.6923076923077
+    },
+    {
+      "weekday": 0,
+      "hour": 5,
+      "pickups": 16434,
+      "mean_pickups": 1264.1538461538462
+    },
+    {
+      "weekday": 0,
+      "hour": 6,
+      "pickups": 32025,
+      "mean_pickups": 2463.4615384615386
+    },
+    {
+      "weekday": 0,
+      "hour": 7,
+      "pickups": 53270,
+      "mean_pickups": 4097.692307692308
+    },
+    {
+      "weekday": 0,
+      "hour": 8,
+      "pickups": 67373,
+      "mean_pickups": 5182.538461538462
+    },
+    {
+      "weekday": 0,
+      "hour": 9,
+      "pickups": 65619,
+      "mean_pickups": 5047.615384615385
+    },
+    {
+      "weekday": 0,
+      "hour": 10,
+      "pickups": 61585,
+      "mean_pickups": 4737.307692307692
+    },
+    {
+      "weekday": 0,
+      "hour": 11,
+      "pickups": 63055,
+      "mean_pickups": 4850.384615384615
+    },
+    {
+      "weekday": 0,
+      "hour": 12,
+      "pickups": 64750,
+      "mean_pickups": 4980.7692307692305
+    },
+    {
+      "weekday": 0,
+      "hour": 13,
+      "pickups": 68008,
+      "mean_pickups": 5231.384615384615
+    },
+    {
+      "weekday": 0,
+      "hour": 14,
+      "pickups": 78037,
+      "mean_pickups": 6002.846153846154
+    },
+    {
+      "weekday": 0,
+      "hour": 15,
+      "pickups": 80757,
+      "mean_pickups": 6212.076923076923
+    },
+    {
+      "weekday": 0,
+      "hour": 16,
+      "pickups": 83261,
+      "mean_pickups": 6404.692307692308
+    },
+    {
+      "weekday": 0,
+      "hour": 17,
+      "pickups": 95810,
+      "mean_pickups": 7370.0
+    },
+    {
+      "weekday": 0,
+      "hour": 18,
+      "pickups": 96211,
+      "mean_pickups": 7400.846153846154
+    },
+    {
+      "weekday": 0,
+      "hour": 19,
+      "pickups": 84297,
+      "mean_pickups": 6484.384615384615
+    },
+    {
+      "weekday": 0,
+      "hour": 20,
+      "pickups": 82331,
+      "mean_pickups": 6333.153846153846
+    },
+    {
+      "weekday": 0,
+      "hour": 21,
+      "pickups": 81538,
+      "mean_pickups": 6272.153846153846
+    },
+    {
+      "weekday": 0,
+      "hour": 22,
+      "pickups": 63133,
+      "mean_pickups": 4856.384615384615
+    },
+    {
+      "weekday": 0,
+      "hour": 23,
+      "pickups": 43847,
+      "mean_pickups": 3372.846153846154
+    },
+    {
+      "weekday": 1,
+      "hour": 0,
+      "pickups": 25094,
+      "mean_pickups": 1930.3076923076924
+    },
+    {
+      "weekday": 1,
+      "hour": 1,
+      "pickups": 12329,
+      "mean_pickups": 948.3846153846154
+    },
+    {
+      "weekday": 1,
+      "hour": 2,
+      "pickups": 6079,
+      "mean_pickups": 467.61538461538464
+    },
+    {
+      "weekday": 1,
+      "hour": 3,
+      "pickups": 4229,
+      "mean_pickups": 325.3076923076923
+    },
+    {
+      "weekday": 1,
+      "hour": 4,
+      "pickups": 5774,
+      "mean_pickups": 444.15384615384613
+    },
+    {
+      "weekday": 1,
+      "hour": 5,
+      "pickups": 13776,
+      "mean_pickups": 1059.6923076923076
+    },
+    {
+      "weekday": 1,
+      "hour": 6,
+      "pickups": 30908,
+      "mean_pickups": 2377.5384615384614
+    },
+    {
+      "weekday": 1,
+      "hour": 7,
+      "pickups": 59884,
+      "mean_pickups": 4606.461538461538
+    },
+    {
+      "weekday": 1,
+      "hour": 8,
+      "pickups": 78402,
+      "mean_pickups": 6030.923076923077
+    },
+    {
+      "weekday": 1,
+      "hour": 9,
+      "pickups": 76452,
+      "mean_pickups": 5880.923076923077
+    },
+    {
+      "weekday": 1,
+      "hour": 10,
+      "pickups": 70414,
+      "mean_pickups": 5416.461538461538
+    },
+    {
+      "weekday": 1,
+      "hour": 11,
+      "pickups": 71565,
+      "mean_pickups": 5505.0
+    },
+    {
+      "weekday": 1,
+      "hour": 12,
+      "pickups": 73600,
+      "mean_pickups": 5661.538461538462
+    },
+    {
+      "weekday": 1,
+      "hour": 13,
+      "pickups": 75637,
+      "mean_pickups": 5818.2307692307695
+    },
+    {
+      "weekday": 1,
+      "hour": 14,
+      "pickups": 83741,
+      "mean_pickups": 6441.615384615385
+    },
+    {
+      "weekday": 1,
+      "hour": 15,
+      "pickups": 87915,
+      "mean_pickups": 6762.692307692308
+    },
+    {
+      "weekday": 1,
+      "hour": 16,
+      "pickups": 90795,
+      "mean_pickups": 6984.2307692307695
+    },
+    {
+      "weekday": 1,
+      "hour": 17,
+      "pickups": 107947,
+      "mean_pickups": 8303.615384615385
+    },
+    {
+      "weekday": 1,
+      "hour": 18,
+      "pickups": 115130,
+      "mean_pickups": 8856.153846153846
+    },
+    {
+      "weekday": 1,
+      "hour": 19,
+      "pickups": 102137,
+      "mean_pickups": 7856.692307692308
+    },
+    {
+      "weekday": 1,
+      "hour": 20,
+      "pickups": 101729,
+      "mean_pickups": 7825.307692307692
+    },
+    {
+      "weekday": 1,
+      "hour": 21,
+      "pickups": 106784,
+      "mean_pickups": 8214.153846153846
+    },
+    {
+      "weekday": 1,
+      "hour": 22,
+      "pickups": 89806,
+      "mean_pickups": 6908.153846153846
+    },
+    {
+      "weekday": 1,
+      "hour": 23,
+      "pickups": 58744,
+      "mean_pickups": 4518.7692307692305
+    },
+    {
+      "weekday": 2,
+      "hour": 0,
+      "pickups": 31047,
+      "mean_pickups": 2388.230769230769
+    },
+    {
+      "weekday": 2,
+      "hour": 1,
+      "pickups": 15388,
+      "mean_pickups": 1183.6923076923076
+    },
+    {
+      "weekday": 2,
+      "hour": 2,
+      "pickups": 8293,
+      "mean_pickups": 637.9230769230769
+    },
+    {
+      "weekday": 2,
+      "hour": 3,
+      "pickups": 5417,
+      "mean_pickups": 416.6923076923077
+    },
+    {
+      "weekday": 2,
+      "hour": 4,
+      "pickups": 6547,
+      "mean_pickups": 503.61538461538464
+    },
+    {
+      "weekday": 2,
+      "hour": 5,
+      "pickups": 13242,
+      "mean_pickups": 1018.6153846153846
+    },
+    {
+      "weekday": 2,
+      "hour": 6,
+      "pickups": 30144,
+      "mean_pickups": 2318.769230769231
+    },
+    {
+      "weekday": 2,
+      "hour": 7,
+      "pickups": 61073,
+      "mean_pickups": 4697.923076923077
+    },
+    {
+      "weekday": 2,
+      "hour": 8,
+      "pickups": 79943,
+      "mean_pickups": 6149.461538461538
+    },
+    {
+      "weekday": 2,
+      "hour": 9,
+      "pickups": 76761,
+      "mean_pickups": 5904.692307692308
+    },
+    {
+      "weekday": 2,
+      "hour": 10,
+      "pickups": 71426,
+      "mean_pickups": 5494.307692307692
+    },
+    {
+      "weekday": 2,
+      "hour": 11,
+      "pickups": 73252,
+      "mean_pickups": 5634.7692307692305
+    },
+    {
+      "weekday": 2,
+      "hour": 12,
+      "pickups": 77779,
+      "mean_pickups": 5983.0
+    },
+    {
+      "weekday": 2,
+      "hour": 13,
+      "pickups": 79416,
+      "mean_pickups": 6108.923076923077
+    },
+    {
+      "weekday": 2,
+      "hour": 14,
+      "pickups": 88954,
+      "mean_pickups": 6842.615384615385
+    },
+    {
+      "weekday": 2,
+      "hour": 15,
+      "pickups": 95009,
+      "mean_pickups": 7308.384615384615
+    },
+    {
+      "weekday": 2,
+      "hour": 16,
+      "pickups": 95551,
+      "mean_pickups": 7350.076923076923
+    },
+    {
+      "weekday": 2,
+      "hour": 17,
+      "pickups": 113190,
+      "mean_pickups": 8706.923076923076
+    },
+    {
+      "weekday": 2,
+      "hour": 18,
+      "pickups": 121470,
+      "mean_pickups": 9343.846153846154
+    },
+    {
+      "weekday": 2,
+      "hour": 19,
+      "pickups": 110827,
+      "mean_pickups": 8525.153846153846
+    },
+    {
+      "weekday": 2,
+      "hour": 20,
+      "pickups": 108818,
+      "mean_pickups": 8370.615384615385
+    },
+    {
+      "weekday": 2,
+      "hour": 21,
+      "pickups": 113164,
+      "mean_pickups": 8704.923076923076
+    },
+    {
+      "weekday": 2,
+      "hour": 22,
+      "pickups": 98939,
+      "mean_pickups": 7610.692307692308
+    },
+    {
+      "weekday": 2,
+      "hour": 23,
+      "pickups": 73123,
+      "mean_pickups": 5624.846153846154
+    },
+    {
+      "weekday": 3,
+      "hour": 0,
+      "pickups": 39255,
+      "mean_pickups": 3019.6153846153848
+    },
+    {
+      "weekday": 3,
+      "hour": 1,
+      "pickups": 19693,
+      "mean_pickups": 1514.8461538461538
+    },
+    {
+      "weekday": 3,
+      "hour": 2,
+      "pickups": 10457,
+      "mean_pickups": 804.3846153846154
+    },
+    {
+      "weekday": 3,
+      "hour": 3,
+      "pickups": 7054,
+      "mean_pickups": 542.6153846153846
+    },
+    {
+      "weekday": 3,
+      "hour": 4,
+      "pickups": 7994,
+      "mean_pickups": 614.9230769230769
+    },
+    {
+      "weekday": 3,
+      "hour": 5,
+      "pickups": 15348,
+      "mean_pickups": 1180.6153846153845
+    },
+    {
+      "weekday": 3,
+      "hour": 6,
+      "pickups": 33253,
+      "mean_pickups": 2557.923076923077
+    },
+    {
+      "weekday": 3,
+      "hour": 7,
+      "pickups": 63297,
+      "mean_pickups": 4869.0
+    },
+    {
+      "weekday": 3,
+      "hour": 8,
+      "pickups": 82484,
+      "mean_pickups": 6344.923076923077
+    },
+    {
+      "weekday": 3,
+      "hour": 9,
+      "pickups": 79542,
+      "mean_pickups": 6118.615384615385
+    },
+    {
+      "weekday": 3,
+      "hour": 10,
+      "pickups": 73949,
+      "mean_pickups": 5688.384615384615
+    },
+    {
+      "weekday": 3,
+      "hour": 11,
+      "pickups": 75553,
+      "mean_pickups": 5811.7692307692305
+    },
+    {
+      "weekday": 3,
+      "hour": 12,
+      "pickups": 78688,
+      "mean_pickups": 6052.923076923077
+    },
+    {
+      "weekday": 3,
+      "hour": 13,
+      "pickups": 83602,
+      "mean_pickups": 6430.923076923077
+    },
+    {
+      "weekday": 3,
+      "hour": 14,
+      "pickups": 93401,
+      "mean_pickups": 7184.692307692308
+    },
+    {
+      "weekday": 3,
+      "hour": 15,
+      "pickups": 99030,
+      "mean_pickups": 7617.692307692308
+    },
+    {
+      "weekday": 3,
+      "hour": 16,
+      "pickups": 104681,
+      "mean_pickups": 8052.384615384615
+    },
+    {
+      "weekday": 3,
+      "hour": 17,
+      "pickups": 125281,
+      "mean_pickups": 9637.0
+    },
+    {
+      "weekday": 3,
+      "hour": 18,
+      "pickups": 136184,
+      "mean_pickups": 10475.692307692309
+    },
+    {
+      "weekday": 3,
+      "hour": 19,
+      "pickups": 125028,
+      "mean_pickups": 9617.538461538461
+    },
+    {
+      "weekday": 3,
+      "hour": 20,
+      "pickups": 118177,
+      "mean_pickups": 9090.538461538461
+    },
+    {
+      "weekday": 3,
+      "hour": 21,
+      "pickups": 120766,
+      "mean_pickups": 9289.692307692309
+    },
+    {
+      "weekday": 3,
+      "hour": 22,
+      "pickups": 114262,
+      "mean_pickups": 8789.384615384615
+    },
+    {
+      "weekday": 3,
+      "hour": 23,
+      "pickups": 91082,
+      "mean_pickups": 7006.307692307692
+    },
+    {
+      "weekday": 4,
+      "hour": 0,
+      "pickups": 59639,
+      "mean_pickups": 4587.615384615385
+    },
+    {
+      "weekday": 4,
+      "hour": 1,
+      "pickups": 34140,
+      "mean_pickups": 2626.153846153846
+    },
+    {
+      "weekday": 4,
+      "hour": 2,
+      "pickups": 20607,
+      "mean_pickups": 1585.1538461538462
+    },
+    {
+      "weekday": 4,
+      "hour": 3,
+      "pickups": 12913,
+      "mean_pickups": 993.3076923076923
+    },
+    {
+      "weekday": 4,
+      "hour": 4,
+      "pickups": 11743,
+      "mean_pickups": 903.3076923076923
+    },
+    {
+      "weekday": 4,
+      "hour": 5,
+      "pickups": 17293,
+      "mean_pickups": 1330.2307692307693
+    },
+    {
+      "weekday": 4,
+      "hour": 6,
+      "pickups": 32613,
+      "mean_pickups": 2508.6923076923076
+    },
+    {
+      "weekday": 4,
+      "hour": 7,
+      "pickups": 55102,
+      "mean_pickups": 4238.615384615385
+    },
+    {
+      "weekday": 4,
+      "hour": 8,
+      "pickups": 66676,
+      "mean_pickups": 5128.923076923077
+    },
+    {
+      "weekday": 4,
+      "hour": 9,
+      "pickups": 66117,
+      "mean_pickups": 5085.923076923077
+    },
+    {
+      "weekday": 4,
+      "hour": 10,
+      "pickups": 66804,
+      "mean_pickups": 5138.7692307692305
+    },
+    {
+      "weekday": 4,
+      "hour": 11,
+      "pickups": 69320,
+      "mean_pickups": 5332.307692307692
+    },
+    {
+      "weekday": 4,
+      "hour": 12,
+      "pickups": 74394,
+      "mean_pickups": 5722.615384615385
+    },
+    {
+      "weekday": 4,
+      "hour": 13,
+      "pickups": 79552,
+      "mean_pickups": 6119.384615384615
+    },
+    {
+      "weekday": 4,
+      "hour": 14,
+      "pickups": 93345,
+      "mean_pickups": 7180.384615384615
+    },
+    {
+      "weekday": 4,
+      "hour": 15,
+      "pickups": 98813,
+      "mean_pickups": 7601.0
+    },
+    {
+      "weekday": 4,
+      "hour": 16,
+      "pickups": 100837,
+      "mean_pickups": 7756.692307692308
+    },
+    {
+      "weekday": 4,
+      "hour": 17,
+      "pickups": 113953,
+      "mean_pickups": 8765.615384615385
+    },
+    {
+      "weekday": 4,
+      "hour": 18,
+      "pickups": 130001,
+      "mean_pickups": 10000.076923076924
+    },
+    {
+      "weekday": 4,
+      "hour": 19,
+      "pickups": 122268,
+      "mean_pickups": 9405.23076923077
+    },
+    {
+      "weekday": 4,
+      "hour": 20,
+      "pickups": 104645,
+      "mean_pickups": 8049.615384615385
+    },
+    {
+      "weekday": 4,
+      "hour": 21,
+      "pickups": 102596,
+      "mean_pickups": 7892.0
+    },
+    {
+      "weekday": 4,
+      "hour": 22,
+      "pickups": 109785,
+      "mean_pickups": 8445.0
+    },
+    {
+      "weekday": 4,
+      "hour": 23,
+      "pickups": 109910,
+      "mean_pickups": 8454.615384615385
+    },
+    {
+      "weekday": 5,
+      "hour": 0,
+      "pickups": 104126,
+      "mean_pickups": 7437.571428571428
+    },
+    {
+      "weekday": 5,
+      "hour": 1,
+      "pickups": 84327,
+      "mean_pickups": 6023.357142857143
+    },
+    {
+      "weekday": 5,
+      "hour": 2,
+      "pickups": 63193,
+      "mean_pickups": 4513.785714285715
+    },
+    {
+      "weekday": 5,
+      "hour": 3,
+      "pickups": 45034,
+      "mean_pickups": 3216.714285714286
+    },
+    {
+      "weekday": 5,
+      "hour": 4,
+      "pickups": 28739,
+      "mean_pickups": 2052.785714285714
+    },
+    {
+      "weekday": 5,
+      "hour": 5,
+      "pickups": 15008,
+      "mean_pickups": 1072.0
+    },
+    {
+      "weekday": 5,
+      "hour": 6,
+      "pickups": 20387,
+      "mean_pickups": 1456.2142857142858
+    },
+    {
+      "weekday": 5,
+      "hour": 7,
+      "pickups": 27557,
+      "mean_pickups": 1968.357142857143
+    },
+    {
+      "weekday": 5,
+      "hour": 8,
+      "pickups": 39574,
+      "mean_pickups": 2826.714285714286
+    },
+    {
+      "weekday": 5,
+      "hour": 9,
+      "pickups": 56287,
+      "mean_pickups": 4020.5
+    },
+    {
+      "weekday": 5,
+      "hour": 10,
+      "pickups": 69061,
+      "mean_pickups": 4932.928571428572
+    },
+    {
+      "weekday": 5,
+      "hour": 11,
+      "pickups": 79067,
+      "mean_pickups": 5647.642857142857
+    },
+    {
+      "weekday": 5,
+      "hour": 12,
+      "pickups": 87260,
+      "mean_pickups": 6232.857142857143
+    },
+    {
+      "weekday": 5,
+      "hour": 13,
+      "pickups": 92078,
+      "mean_pickups": 6577.0
+    },
+    {
+      "weekday": 5,
+      "hour": 14,
+      "pickups": 94165,
+      "mean_pickups": 6726.071428571428
+    },
+    {
+      "weekday": 5,
+      "hour": 15,
+      "pickups": 101343,
+      "mean_pickups": 7238.785714285715
+    },
+    {
+      "weekday": 5,
+      "hour": 16,
+      "pickups": 109129,
+      "mean_pickups": 7794.928571428572
+    },
+    {
+      "weekday": 5,
+      "hour": 17,
+      "pickups": 114596,
+      "mean_pickups": 8185.428571428572
+    },
+    {
+      "weekday": 5,
+      "hour": 18,
+      "pickups": 123026,
+      "mean_pickups": 8787.57142857143
+    },
+    {
+      "weekday": 5,
+      "hour": 19,
+      "pickups": 120124,
+      "mean_pickups": 8580.285714285714
+    },
+    {
+      "weekday": 5,
+      "hour": 20,
+      "pickups": 108387,
+      "mean_pickups": 7741.928571428572
+    },
+    {
+      "weekday": 5,
+      "hour": 21,
+      "pickups": 107604,
+      "mean_pickups": 7686.0
+    },
+    {
+      "weekday": 5,
+      "hour": 22,
+      "pickups": 117618,
+      "mean_pickups": 8401.285714285714
+    },
+    {
+      "weekday": 5,
+      "hour": 23,
+      "pickups": 124323,
+      "mean_pickups": 8880.214285714286
+    },
+    {
+      "weekday": 6,
+      "hour": 0,
+      "pickups": 102085,
+      "mean_pickups": 7852.692307692308
+    },
+    {
+      "weekday": 6,
+      "hour": 1,
+      "pickups": 81461,
+      "mean_pickups": 6266.2307692307695
+    },
+    {
+      "weekday": 6,
+      "hour": 2,
+      "pickups": 61324,
+      "mean_pickups": 4717.2307692307695
+    },
+    {
+      "weekday": 6,
+      "hour": 3,
+      "pickups": 43403,
+      "mean_pickups": 3338.6923076923076
+    },
+    {
+      "weekday": 6,
+      "hour": 4,
+      "pickups": 30543,
+      "mean_pickups": 2349.4615384615386
+    },
+    {
+      "weekday": 6,
+      "hour": 5,
+      "pickups": 16299,
+      "mean_pickups": 1253.7692307692307
+    },
+    {
+      "weekday": 6,
+      "hour": 6,
+      "pickups": 19433,
+      "mean_pickups": 1494.8461538461538
+    },
+    {
+      "weekday": 6,
+      "hour": 7,
+      "pickups": 23010,
+      "mean_pickups": 1770.0
+    },
+    {
+      "weekday": 6,
+      "hour": 8,
+      "pickups": 31055,
+      "mean_pickups": 2388.846153846154
+    },
+    {
+      "weekday": 6,
+      "hour": 9,
+      "pickups": 47433,
+      "mean_pickups": 3648.6923076923076
+    },
+    {
+      "weekday": 6,
+      "hour": 10,
+      "pickups": 63095,
+      "mean_pickups": 4853.461538461538
+    },
+    {
+      "weekday": 6,
+      "hour": 11,
+      "pickups": 76122,
+      "mean_pickups": 5855.538461538462
+    },
+    {
+      "weekday": 6,
+      "hour": 12,
+      "pickups": 83348,
+      "mean_pickups": 6411.384615384615
+    },
+    {
+      "weekday": 6,
+      "hour": 13,
+      "pickups": 86609,
+      "mean_pickups": 6662.2307692307695
+    },
+    {
+      "weekday": 6,
+      "hour": 14,
+      "pickups": 89424,
+      "mean_pickups": 6878.7692307692305
+    },
+    {
+      "weekday": 6,
+      "hour": 15,
+      "pickups": 90116,
+      "mean_pickups": 6932.0
+    },
+    {
+      "weekday": 6,
+      "hour": 16,
+      "pickups": 92371,
+      "mean_pickups": 7105.461538461538
+    },
+    {
+      "weekday": 6,
+      "hour": 17,
+      "pickups": 92957,
+      "mean_pickups": 7150.538461538462
+    },
+    {
+      "weekday": 6,
+      "hour": 18,
+      "pickups": 90273,
+      "mean_pickups": 6944.076923076923
+    },
+    {
+      "weekday": 6,
+      "hour": 19,
+      "pickups": 78644,
+      "mean_pickups": 6049.538461538462
+    },
+    {
+      "weekday": 6,
+      "hour": 20,
+      "pickups": 74929,
+      "mean_pickups": 5763.7692307692305
+    },
+    {
+      "weekday": 6,
+      "hour": 21,
+      "pickups": 69902,
+      "mean_pickups": 5377.076923076923
+    },
+    {
+      "weekday": 6,
+      "hour": 22,
+      "pickups": 59393,
+      "mean_pickups": 4568.692307692308
+    },
+    {
+      "weekday": 6,
+      "hour": 23,
+      "pickups": 44816,
+      "mean_pickups": 3447.3846153846152
+    }
+  ],
+  "hotspots": [
+    {
+      "zone_id": 237,
+      "zone": "Upper East Side South",
+      "pickups": 504013,
+      "share": 0.043528923143809205
+    },
+    {
+      "zone_id": 132,
+      "zone": "JFK Airport",
+      "pickups": 456478,
+      "share": 0.03942357792128325
+    },
+    {
+      "zone_id": 161,
+      "zone": "Midtown Center",
+      "pickups": 453816,
+      "share": 0.03919367513423447
+    },
+    {
+      "zone_id": 236,
+      "zone": "Upper East Side North",
+      "pickups": 441813,
+      "share": 0.03815703984011479
+    },
+    {
+      "zone_id": 186,
+      "zone": "Penn Station/Madison Sq West",
+      "pickups": 357860,
+      "share": 0.030906465579744097
+    },
+    {
+      "zone_id": 162,
+      "zone": "Midtown East",
+      "pickups": 339642,
+      "share": 0.02933307377867167
+    },
+    {
+      "zone_id": 142,
+      "zone": "Lincoln Square East",
+      "pickups": 332231,
+      "share": 0.028693025110445317
+    },
+    {
+      "zone_id": 79,
+      "zone": "East Village",
+      "pickups": 321334,
+      "share": 0.027751909156098722
+    }
+  ],
+  "airport": [
+    {
+      "category": "JFK",
+      "trips": 434266,
+      "exact_median_miles": 16.97,
+      "exact_median_charge": 88.46
+    },
+    {
+      "category": "LaGuardia",
+      "trips": 294255,
+      "exact_median_miles": 9.4,
+      "exact_median_charge": 70.76
+    },
+    {
+      "category": "Other zones",
+      "trips": 10152955,
+      "exact_median_miles": 1.93,
+      "exact_median_charge": 23.72
+    }
+  ],
+  "airport_project_medians": [
+    {
+      "category": "JFK",
+      "median_miles": 17.0,
+      "median_charge": 88.46
+    },
+    {
+      "category": "LaGuardia",
+      "median_miles": 9.4,
+      "median_charge": 70.76
+    },
+    {
+      "category": "Other zones",
+      "median_miles": 1.9,
+      "median_charge": 23.72
+    }
+  ],
+  "distance": [
+    {
+      "band": "1: <1 mile",
+      "trips": 2043823,
+      "charges": 32354359.699996557,
+      "trip_share": 0.1878258978837062,
+      "charge_share": 0.09450447632225402
+    },
+    {
+      "band": "2: 1\u2013<3 miles",
+      "trips": 4888764,
+      "charges": 113523214.99001877,
+      "trip_share": 0.44927397717000894,
+      "charge_share": 0.33159215890931454
+    },
+    {
+      "band": "3: 3\u2013<10 miles",
+      "trips": 3078893,
+      "charges": 123453327.90007102,
+      "trip_share": 0.28294810373151585,
+      "charge_share": 0.3605972181683127
+    },
+    {
+      "band": "4: 10+ miles",
+      "trips": 869996,
+      "charges": 73027057.15004627,
+      "trip_share": 0.07995202121476902,
+      "charge_share": 0.21330614660011873
+    }
+  ],
+  "duration": [
+    {
+      "weekend": false,
+      "hour": 0,
+      "trips": 26131,
+      "q25": 10.7,
+      "median": 12.633333333333333,
+      "q75": 14.766666666666667
+    },
+    {
+      "weekend": false,
+      "hour": 1,
+      "trips": 12797,
+      "q25": 10.0,
+      "median": 11.75,
+      "q75": 13.633333333333333
+    },
+    {
+      "weekend": false,
+      "hour": 2,
+      "trips": 6735,
+      "q25": 9.666666666666666,
+      "median": 11.266666666666667,
+      "q75": 13.083333333333334
+    },
+    {
+      "weekend": false,
+      "hour": 3,
+      "trips": 4012,
+      "q25": 9.466666666666667,
+      "median": 11.066666666666666,
+      "q75": 12.816666666666666
+    },
+    {
+      "weekend": false,
+      "hour": 4,
+      "trips": 4308,
+      "q25": 9.05,
+      "median": 10.65,
+      "q75": 12.383333333333333
+    },
+    {
+      "weekend": false,
+      "hour": 5,
+      "trips": 10132,
+      "q25": 9.233333333333333,
+      "median": 10.816666666666666,
+      "q75": 12.55
+    },
+    {
+      "weekend": false,
+      "hour": 6,
+      "trips": 25458,
+      "q25": 9.916666666666666,
+      "median": 11.816666666666666,
+      "q75": 13.9
+    },
+    {
+      "weekend": false,
+      "hour": 7,
+      "trips": 52354,
+      "q25": 11.833333333333334,
+      "median": 14.316666666666666,
+      "q75": 17.266666666666666
+    },
+    {
+      "weekend": false,
+      "hour": 8,
+      "trips": 64120,
+      "q25": 14.166666666666666,
+      "median": 17.166666666666668,
+      "q75": 20.816666666666666
+    },
+    {
+      "weekend": false,
+      "hour": 9,
+      "trips": 57743,
+      "q25": 15.0,
+      "median": 18.566666666666666,
+      "q75": 22.966666666666665
+    },
+    {
+      "weekend": false,
+      "hour": 10,
+      "trips": 50680,
+      "q25": 15.733333333333333,
+      "median": 19.733333333333334,
+      "q75": 24.75
+    },
+    {
+      "weekend": false,
+      "hour": 11,
+      "trips": 50125,
+      "q25": 16.5,
+      "median": 20.816666666666666,
+      "q75": 26.516666666666666
+    },
+    {
+      "weekend": false,
+      "hour": 12,
+      "trips": 51250,
+      "q25": 16.3,
+      "median": 20.666666666666668,
+      "q75": 26.266666666666666
+    },
+    {
+      "weekend": false,
+      "hour": 13,
+      "trips": 54460,
+      "q25": 16.033333333333335,
+      "median": 20.1,
+      "q75": 25.366666666666667
+    },
+    {
+      "weekend": false,
+      "hour": 14,
+      "trips": 61140,
+      "q25": 16.466666666666665,
+      "median": 20.433333333333334,
+      "q75": 25.433333333333334
+    },
+    {
+      "weekend": false,
+      "hour": 15,
+      "trips": 65486,
+      "q25": 16.616666666666667,
+      "median": 20.616666666666667,
+      "q75": 25.533333333333335
+    },
+    {
+      "weekend": false,
+      "hour": 16,
+      "trips": 56741,
+      "q25": 15.983333333333333,
+      "median": 19.833333333333332,
+      "q75": 24.683333333333334
+    },
+    {
+      "weekend": false,
+      "hour": 17,
+      "trips": 69580,
+      "q25": 15.55,
+      "median": 19.383333333333333,
+      "q75": 24.283333333333335
+    },
+    {
+      "weekend": false,
+      "hour": 18,
+      "trips": 74312,
+      "q25": 14.75,
+      "median": 18.15,
+      "q75": 22.433333333333334
+    },
+    {
+      "weekend": false,
+      "hour": 19,
+      "trips": 73446,
+      "q25": 13.95,
+      "median": 17.0,
+      "q75": 20.933333333333334
+    },
+    {
+      "weekend": false,
+      "hour": 20,
+      "trips": 90495,
+      "q25": 13.366666666666667,
+      "median": 16.116666666666667,
+      "q75": 19.583333333333332
+    },
+    {
+      "weekend": false,
+      "hour": 21,
+      "trips": 95203,
+      "q25": 13.016666666666667,
+      "median": 15.583333333333334,
+      "q75": 18.733333333333334
+    },
+    {
+      "weekend": false,
+      "hour": 22,
+      "trips": 83318,
+      "q25": 12.583333333333334,
+      "median": 15.083333333333334,
+      "q75": 18.2
+    },
+    {
+      "weekend": false,
+      "hour": 23,
+      "trips": 60884,
+      "q25": 11.916666666666666,
+      "median": 14.25,
+      "q75": 17.116666666666667
+    },
+    {
+      "weekend": true,
+      "hour": 0,
+      "trips": 33398,
+      "q25": 12.433333333333334,
+      "median": 14.866666666666667,
+      "q75": 17.6
+    },
+    {
+      "weekend": true,
+      "hour": 1,
+      "trips": 26551,
+      "q25": 11.866666666666667,
+      "median": 13.933333333333334,
+      "q75": 16.3
+    },
+    {
+      "weekend": true,
+      "hour": 2,
+      "trips": 19230,
+      "q25": 11.283333333333333,
+      "median": 13.233333333333333,
+      "q75": 15.416666666666666
+    },
+    {
+      "weekend": true,
+      "hour": 3,
+      "trips": 13237,
+      "q25": 10.7,
+      "median": 12.366666666666667,
+      "q75": 14.283333333333333
+    },
+    {
+      "weekend": true,
+      "hour": 4,
+      "trips": 7861,
+      "q25": 10.033333333333333,
+      "median": 11.766666666666667,
+      "q75": 13.616666666666667
+    },
+    {
+      "weekend": true,
+      "hour": 5,
+      "trips": 3394,
+      "q25": 9.4,
+      "median": 11.083333333333334,
+      "q75": 12.916666666666666
+    },
+    {
+      "weekend": true,
+      "hour": 6,
+      "trips": 5026,
+      "q25": 9.15,
+      "median": 10.95,
+      "q75": 12.85
+    },
+    {
+      "weekend": true,
+      "hour": 7,
+      "trips": 6635,
+      "q25": 9.333333333333334,
+      "median": 11.116666666666667,
+      "q75": 13.1
+    },
+    {
+      "weekend": true,
+      "hour": 8,
+      "trips": 10470,
+      "q25": 10.2,
+      "median": 12.183333333333334,
+      "q75": 14.35
+    },
+    {
+      "weekend": true,
+      "hour": 9,
+      "trips": 16470,
+      "q25": 11.166666666666666,
+      "median": 13.316666666666666,
+      "q75": 15.7
+    },
+    {
+      "weekend": true,
+      "hour": 10,
+      "trips": 21393,
+      "q25": 12.05,
+      "median": 14.416666666666666,
+      "q75": 17.233333333333334
+    },
+    {
+      "weekend": true,
+      "hour": 11,
+      "trips": 25277,
+      "q25": 12.9,
+      "median": 15.616666666666667,
+      "q75": 18.95
+    },
+    {
+      "weekend": true,
+      "hour": 12,
+      "trips": 28108,
+      "q25": 13.466666666666667,
+      "median": 16.383333333333333,
+      "q75": 20.2
+    },
+    {
+      "weekend": true,
+      "hour": 13,
+      "trips": 28892,
+      "q25": 13.75,
+      "median": 16.85,
+      "q75": 20.85
+    },
+    {
+      "weekend": true,
+      "hour": 14,
+      "trips": 28674,
+      "q25": 14.183333333333334,
+      "median": 17.383333333333333,
+      "q75": 21.533333333333335
+    },
+    {
+      "weekend": true,
+      "hour": 15,
+      "trips": 30290,
+      "q25": 14.4,
+      "median": 17.75,
+      "q75": 21.933333333333334
+    },
+    {
+      "weekend": true,
+      "hour": 16,
+      "trips": 32753,
+      "q25": 14.483333333333333,
+      "median": 17.883333333333333,
+      "q75": 22.1
+    },
+    {
+      "weekend": true,
+      "hour": 17,
+      "trips": 33411,
+      "q25": 14.3,
+      "median": 17.666666666666668,
+      "q75": 22.016666666666666
+    },
+    {
+      "weekend": true,
+      "hour": 18,
+      "trips": 34460,
+      "q25": 14.083333333333334,
+      "median": 17.383333333333333,
+      "q75": 21.816666666666666
+    },
+    {
+      "weekend": true,
+      "hour": 19,
+      "trips": 31860,
+      "q25": 13.816666666666666,
+      "median": 17.083333333333332,
+      "q75": 21.466666666666665
+    },
+    {
+      "weekend": true,
+      "hour": 20,
+      "trips": 29051,
+      "q25": 13.333333333333334,
+      "median": 16.366666666666667,
+      "q75": 20.533333333333335
+    },
+    {
+      "weekend": true,
+      "hour": 21,
+      "trips": 28312,
+      "q25": 12.933333333333334,
+      "median": 15.75,
+      "q75": 19.683333333333334
+    },
+    {
+      "weekend": true,
+      "hour": 22,
+      "trips": 27710,
+      "q25": 12.7,
+      "median": 15.5,
+      "q75": 19.4
+    },
+    {
+      "weekend": true,
+      "hour": 23,
+      "trips": 25950,
+      "q25": 12.316666666666666,
+      "median": 15.016666666666667,
+      "q75": 18.483333333333334
+    }
+  ]
+}

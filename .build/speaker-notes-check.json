@@ -1,0 +1,26 @@
+{
+  "output": "C:\\Users\\Robben's Laptop\\OneDrive\\Documents\\Personal Projects\\nyc-taxi-flow\\reports\\presentation\\NYC Taxi Flow - Sections 05-06 - Speaker Notes.pptx",
+  "slide_count": 19,
+  "changed_notes_slides": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "changed_parts": [
+    "ppt/sections05_06/ppt/notesSlides/notesSlide1.xml",
+    "ppt/sections05_06/ppt/notesSlides/notesSlide2.xml",
+    "ppt/sections05_06/ppt/notesSlides/notesSlide3.xml",
+    "ppt/sections05_06/ppt/notesSlides/notesSlide4.xml",
+    "ppt/sections05_06/ppt/notesSlides/notesSlide5.xml",
+    "ppt/sections05_06/ppt/notesSlides/notesSlide6.xml",
+    "ppt/sections05_06/ppt/notesSlides/notesSlide7.xml",
+    "ppt/sections05_06/ppt/notesSlides/notesSlide8.xml"
+  ],
+  "all_slide_xml_and_charts_unchanged": true,
+  "sha256": "b214ff3ab120fdc1f376c9864264e93f2fa35c79be995295e53e28be09dd2aec"
+}

@@ -9,6 +9,8 @@
 
 `taxi_zone_lookup.csv` supplies pickup-zone names. Upload this folder and set the notebook's `DATA_DIR` to its container location.
 
+`taxi_zones.geojson` adds 263 official TLC zone boundaries for the map. It was converted from the [TLC zone shapefile](https://d37ci6vzurychx.cloudfront.net/misc/taxi_zones.zip) to WGS84 longitude/latitude, rounded to six decimal places. Source SHA-256 and conversion versions are stored inside the file. All zone IDs and borough names were checked against the supplied lookup. Include this file when uploading the dataset folder; drawing the map needs only Matplotlib.
+
 The notebook selects the latest three consecutive monthly files. Actual raw pickup timestamps range from **2009-01-01** to **2026-11-06**, showing why filenames alone cannot establish coverage. Pickup analysis is restricted to the selected August–October 2026 months.
 
 Streaming ETL retained **10,881,476 accepted** paid-trip rows and **697,378 rejected** rows with reasons. Invalid distance accounted for **394,650** rejections and invalid duration for **259,239**. Pickup counts use valid pickup clocks independently of later fare and drop-off checks.

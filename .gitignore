@@ -71,6 +71,7 @@ replay_pid*
 /dataset/*
 !/dataset/README.md
 !/dataset/taxi_zone_lookup.csv
+!/dataset/taxi_zones.geojson
 !/dataset/yellow_tripdata_2026/
 /dataset/yellow_tripdata_2026/*
 !/dataset/yellow_tripdata_2026/yellow_tripdata_2026-??.parquet
