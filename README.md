@@ -23,7 +23,7 @@ After replay, train on August–September and test on October. Five training-sel
 
 ## Executed results
 
-Nine code cells completed. Three micro-batches processed **11,578,854 records**: **10,881,476 accepted** and **697,378 rejected**. Invalid distance and duration caused most rejections.
+The stream processed **11,578,854 records** in three micro-batches: **10,881,476 accepted** and **697,378 rejected**. Invalid distance and duration caused most rejections.
 
 | October test | MAE | RMSE | WAPE |
 | --- | ---: | ---: | ---: |
@@ -34,8 +34,26 @@ MAE and RMSE measure pickups per zone-hour. Model MAE was **23.45% higher** than
 
 Upper East Side South led observed pickups with **504,013**. Accepted trips averaged **3.70 miles** and **18.4 minutes**. Tables and plots are saved in the notebook.
 
+## Presentation figures
+
+Seven 220 dpi PNGs are saved in [reports/figures](reports/figures). Each notebook analysis includes a question, Spark calculation, interpretation, period, and population. The first six figures describe historical August–October records after replay; the last evaluates October forecasts.
+
+Mean daily pickups rose **30.9%** from August to October. Thursday at **18:00** was the busiest average weekday-hour. Trips of 10+ miles accounted for **8.0% of accepted trips** and **21.3% of recorded charges**.
+
+| Figure | Question |
+| --- | --- |
+| [Daily activity](reports/figures/01_daily_activity.png) | How does activity change across months? |
+| [Weekday and hour](reports/figures/02_weekday_hour_activity.png) | Which weekday-hour combinations are busiest? |
+| [Pickup hotspots](reports/figures/03_pickup_hotspots.png) | Where are pickups concentrated? |
+| [Airport trips](reports/figures/04_airport_trip_mix.png) | How do airport distances and charges differ? |
+| [Distance and charges](reports/figures/05_distance_charge_shares.png) | How much do long trips contribute to charges? |
+| [Duration by hour](reports/figures/06_duration_by_hour.png) | How does duration vary for similar-distance trips? |
+| [Forecast diagnostics](reports/figures/07_forecast_diagnostics.png) | When does the model miss observed activity? |
+
 ## Outputs and limits
 
-`OUTPUT_DIR` stores replay files, checkpoints, records, settings, and the model. Keep it to resume unchanged ingestion; use a fresh folder after input or ETL changes. Export outputs before removing the container. Restart recovery has not been separately tested.
+`OUTPUT_DIR` stores replay files, checkpoints, records, settings, and the model. `FIGURE_DIR` stores slide figures alongside the uploaded project. Keep outputs to resume unchanged ingestion; use a fresh folder after input or ETL changes. Export outputs before removing the container.
+
+The expanded notebook completed all **15 code cells** in the existing container using its saved stream checkpoint. Row totals and model scores matched the earlier run; all seven figures were visually checked.
 
 Duplicate trips can remain. Three months, five zones, and one holdout limit generalization. Pickup counts describe observed activity. See the [dataset notes](dataset/README.md).
