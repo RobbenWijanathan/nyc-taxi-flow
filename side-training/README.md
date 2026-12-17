@@ -1,8 +1,8 @@
 # NYC Taxi Flow — geographic coverage experiment
 
-[Experiment notebook](experiments.ipynb) · [Model capacity](capacity/README.md) · [Extended comparison](capacity-plus/README.md) · [Global and specialist models](unified/README.md)
+[PySpark training](../notebooks/side_training.ipynb) · [Saved results](experiments.ipynb) · [Model capacity](capacity/README.md) · [Extended comparison](capacity-plus/README.md) · [Global and specialist models](unified/README.md)
 
-The notebook reads the saved score tables. To repeat all fits on a fresh checkout, prepare the Docker cache below and enable training in the notebook. The models and hourly predictions stay local.
+Open the PySpark training notebook in JupyterLab to fit the coverage models and compare global and specialist forecasts. It reads the raw dataset directly. Adjust the data and output paths in the first cell and run all cells. The saved results notebook reads the published scores and can also launch the original Docker scripts.
 
 ## Finding
 

@@ -1,6 +1,8 @@
 # NYC Taxi Flow
 
-One self-contained [PySpark notebook](notebooks/nyc_yellow_taxi_2026.ipynb) for streaming ETL, historical analysis, and hourly pickup prediction using **August–October 2026** Yellow Taxi records.
+The main [PySpark notebook](notebooks/nyc_yellow_taxi_2026.ipynb) covers streaming ETL, historical analysis, and hourly pickup prediction using **August–October 2026** Yellow Taxi records.
+
+The [side-training notebook](notebooks/side_training.ipynb) fits gradient boosted trees for different zone groups, tree counts and depths. It runs independently with the same dataset.
 
 ## Run in JupyterLab
 

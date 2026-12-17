@@ -84,3 +84,4 @@ replay_pid*
 !/dataset/yellow_tripdata_2026/
 /dataset/yellow_tripdata_2026/*
 !/dataset/yellow_tripdata_2026/yellow_tripdata_2026-??.parquet
+/side_training_output/
