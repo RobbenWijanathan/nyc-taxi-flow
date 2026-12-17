@@ -2,7 +2,7 @@
 
 [PySpark training](../notebooks/side_training.ipynb) · [Saved results](experiments.ipynb) · [Model capacity](capacity/README.md) · [Extended comparison](capacity-plus/README.md) · [Global and specialist models](unified/README.md)
 
-Open the PySpark training notebook in JupyterLab to fit the coverage models and compare global and specialist forecasts. It reads the raw dataset directly. Adjust the data and output paths in the first cell and run all cells. The saved results notebook reads the published scores and can also launch the original Docker scripts.
+Open the PySpark training notebook in JupyterLab to fit the coverage models and compare global and specialist forecasts. It reads the raw dataset directly. A clean run fits 28 separate pipelines and 24 ensembles, including the bin controls and the 265-location checks. The notebook exports per-zone and daily scores, fit times, node counts, eight figures and a six-page capacity report. The checked-in run reused 47 earlier fits and trained five. Reused specialist and global checkpoints include predictions and timing data only. Adjust the data and output paths in the first cell and run all cells. The saved results notebook reads the published scores and can also launch the original Docker scripts.
 
 ## Finding
 
