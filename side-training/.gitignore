@@ -1,0 +1,11 @@
+/run*/
+/capacity/*/
+/capacity-plus/*/
+/unified/*/
+*.pdf
+*.png
+/capacity-plus/paired-zone-days.csv
+/capacity-plus/zero-check.csv
+/unified/additional.py
+/unified/additional.ps1
+/unified/partial.py
